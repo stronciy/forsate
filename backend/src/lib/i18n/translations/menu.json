@@ -1,0 +1,44 @@
+{
+  "en": {
+    "menu_not_found": "Menu not found",
+    "menu_created_successfully": "Menu created successfully",
+    "menu_updated_successfully": "Menu updated successfully",
+    "menu_deleted_successfully": "Menu deleted successfully",
+    "failed_fetch_menus": "Failed to fetch menus",
+    "failed_create_menu": "Failed to create menu",
+    "failed_update_menu": "Failed to update menu",
+    "failed_delete_menu": "Failed to delete menu",
+    "server_error": "Server error",
+    "menu_name_required": "Menu name is required",
+    "menu_description_required": "Menu description is required",
+    "invalid_menu_data": "Invalid menu data"
+  },
+  "ar": {
+    "menu_not_found": "القائمة غير موجودة",
+    "menu_created_successfully": "تم إنشاء القائمة بنجاح",
+    "menu_updated_successfully": "تم تحديث القائمة بنجاح",
+    "menu_deleted_successfully": "تم حذف القائمة بنجاح",
+    "failed_fetch_menus": "فشل في جلب القوائم",
+    "failed_create_menu": "فشل في إنشاء القائمة",
+    "failed_update_menu": "فشل في تحديث القائمة",
+    "failed_delete_menu": "فشل في حذف القائمة",
+    "server_error": "خطأ في الخادم",
+    "menu_name_required": "اسم القائمة مطلوب",
+    "menu_description_required": "وصف القائمة مطلوب",
+    "invalid_menu_data": "بيانات القائمة غير صحيحة"
+  },
+  "ru": {
+    "menu_not_found": "Меню не найдено",
+    "menu_created_successfully": "Меню успешно создано",
+    "menu_updated_successfully": "Меню успешно обновлено",
+    "menu_deleted_successfully": "Меню успешно удалено",
+    "failed_fetch_menus": "Не удалось получить меню",
+    "failed_create_menu": "Не удалось создать меню",
+    "failed_update_menu": "Не удалось обновить меню",
+    "failed_delete_menu": "Не удалось удалить меню",
+    "server_error": "Ошибка сервера",
+    "menu_name_required": "Название меню обязательно",
+    "menu_description_required": "Описание меню обязательно",
+    "invalid_menu_data": "Неверные данные меню"
+  }
+}

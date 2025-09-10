@@ -1,0 +1,23 @@
+{
+  "title": "Complete Your Profile",
+  "subtitle": "Please complete the required information to access all platform features",
+  "loading": "Loading...",
+  "notAuthorized": "Not authorized",
+  "profileError": "Error completing profile",
+  "connectionError": "Connection error",
+  "successMessage": "✅ Profile completed successfully! Redirecting...",
+  "firstName": "First Name",
+  "firstNamePlaceholder": "Ahmed",
+  "lastName": "Last Name",
+  "lastNamePlaceholder": "Mohammed",
+  "phone": "Phone Number",
+  "dateOfBirth": "Date of Birth",
+  "gender": "Gender",
+  "selectGender": "Select Gender",
+  "male": "Male",
+  "female": "Female",
+  "other": "Other",
+  "saving": "Saving...",
+  "completeProfile": "Complete Profile",
+  "signOut": "Sign Out"
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="buildingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5DC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DDD;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="400" height="150" fill="url(#skyGradient)"/>
+  
+  <!-- Ground -->
+  <rect x="0" y="150" width="400" height="150" fill="#90EE90"/>
+  
+  <!-- Main building -->
+  <rect x="100" y="50" width="200" height="200" fill="url(#buildingGradient)" stroke="#999" stroke-width="2"/>
+  
+  <!-- Roof -->
+  <polygon points="90,50 200,20 310,50" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+  
+  <!-- Windows -->
+  <rect x="120" y="80" width="30" height="40" fill="#87CEEB" stroke="#333" stroke-width="1"/>
+  <rect x="250" y="80" width="30" height="40" fill="#87CEEB" stroke="#333" stroke-width="1"/>
+  <rect x="120" y="140" width="30" height="40" fill="#87CEEB" stroke="#333" stroke-width="1"/>
+  <rect x="250" y="140" width="30" height="40" fill="#87CEEB" stroke="#333" stroke-width="1"/>
+  
+  <!-- Window frames -->
+  <line x1="135" y1="80" x2="135" y2="120" stroke="#333" stroke-width="1"/>
+  <line x1="120" y1="100" x2="150" y2="100" stroke="#333" stroke-width="1"/>
+  <line x1="265" y1="80" x2="265" y2="120" stroke="#333" stroke-width="1"/>
+  <line x1="250" y1="100" x2="280" y2="100" stroke="#333" stroke-width="1"/>
+  <line x1="135" y1="140" x2="135" y2="180" stroke="#333" stroke-width="1"/>
+  <line x1="120" y1="160" x2="150" y2="160" stroke="#333" stroke-width="1"/>
+  <line x1="265" y1="140" x2="265" y2="180" stroke="#333" stroke-width="1"/>
+  <line x1="250" y1="160" x2="280" y2="160" stroke="#333" stroke-width="1"/>
+  
+  <!-- Door -->
+  <rect x="180" y="180" width="40" height="70" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+  <circle cx="210" cy="215" r="2" fill="#FFD700"/>
+  
+  <!-- Balcony -->
+  <rect x="170" y="130" width="60" height="30" fill="none" stroke="#999" stroke-width="2"/>
+  <line x1="175" y1="130" x2="175" y2="160" stroke="#999" stroke-width="1"/>
+  <line x1="185" y1="130" x2="185" y2="160" stroke="#999" stroke-width="1"/>
+  <line x1="195" y1="130" x2="195" y2="160" stroke="#999" stroke-width="1"/>
+  <line x1="205" y1="130" x2="205" y2="160" stroke="#999" stroke-width="1"/>
+  <line x1="215" y1="130" x2="215" y2="160" stroke="#999" stroke-width="1"/>
+  <line x1="225" y1="130" x2="225" y2="160" stroke="#999" stroke-width="1"/>
+  
+  <!-- Trees -->
+  <circle cx="50" cy="200" r="25" fill="#228B22"/>
+  <rect x="47" y="200" width="6" height="50" fill="#8B4513"/>
+  
+  <circle cx="350" cy="190" r="30" fill="#228B22"/>
+  <rect x="347" y="190" width="6" height="60" fill="#8B4513"/>
+  
+  <!-- Clouds -->
+  <ellipse cx="80" cy="40" rx="20" ry="12" fill="white" opacity="0.8"/>
+  <ellipse cx="320" cy="35" rx="25" ry="15" fill="white" opacity="0.8"/>
+  
+  <!-- Title -->
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Luxury Apartment</text>
+</svg>

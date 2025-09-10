@@ -1,0 +1,10 @@
+{
+  "user_registered": "Пользователь успешно зарегистрирован. Пожалуйста, подтвердите ваш email.",
+  "login_successful": "Вход выполнен успешно",
+  "email_verified": "Email успешно подтвержден",
+  "verification_sent": "Ссылка для подтверждения отправлена на ваш email",
+  "password_reset_sent": "Если email существует, вы получите ссылку для сброса пароля",
+  "password_reset_sent_confirmed": "Ссылка для сброса пароля отправлена на ваш email",
+  "password_reset_success": "Пароль успешно сброшен",
+  "logout_successful": "Выход выполнен успешно"
+}

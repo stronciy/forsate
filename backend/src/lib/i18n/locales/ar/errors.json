@@ -1,0 +1,21 @@
+{
+  "validation_error": "خطأ في التحقق",
+  "email_required": "البريد الإلكتروني مطلوب",
+  "password_required": "كلمة المرور مطلوبة",
+  "first_name_required": "الاسم الأول مطلوب",
+  "last_name_required": "اسم العائلة مطلوب",
+  "invalid_email": "تنسيق البريد الإلكتروني غير صحيح",
+  "password_too_short": "كلمة المرور يجب أن تكون 8 أحرف على الأقل",
+  "email_already_registered": "البريد الإلكتروني مستخدم بالفعل",
+  "server_error": "خطأ في الخادم",
+  "email_password_required": "البريد الإلكتروني وكلمة المرور مطلوبان",
+  "invalid_credentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+  "account_inactive": "الحساب غير نشط",
+  "verification_token_required": "رمز التحقق مطلوب",
+  "invalid_verification_token": "رمز التحقق غير صحيح أو منتهي الصلاحية",
+  "verification_token_expired": "رمز التحقق منتهي الصلاحية",
+  "email_already_verified": "البريد الإلكتروني مؤكد بالفعل",
+  "user_not_found": "المستخدم غير موجود",
+  "token_password_required": "الرمز وكلمة المرور الجديدة مطلوبان",
+  "invalid_reset_token": "رمز إعادة التعيين غير صحيح أو منتهي الصلاحية"
+}

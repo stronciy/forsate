@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تأكيد البريد الإلكتروني - Email Verification | Forsate</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #f5f5f5;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            position: relative;
+            border: 1px solid #e0e0e0;
+        }
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #000000;
+        }
+        .header {
+            background: #2c2c2c;
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+            position: relative;
+            border-bottom: 3px solid #000000;
+        }
+
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+        .logo {
+            width: 80px;
+            height: 80px;
+            background: #ffffff;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            border: 2px solid #cccccc;
+        }
+        .header h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 18px;
+            color: #cccccc;
+            font-weight: 300;
+        }
+        .content {
+            padding: 50px 40px;
+            background: #ffffff;
+        }
+
+        .welcome-text {
+            font-size: 24px;
+            font-weight: 600;
+            color: #2c2c2c;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .verification-btn {
+            display: inline-block;
+            background: #2c2c2c;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 18px 40px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 16px;
+            text-align: center;
+            margin: 30px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            border: 2px solid #2c2c2c;
+        }
+
+        .verification-btn:hover {
+            background: #ffffff;
+            color: #2c2c2c;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+        }
+        .section-card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 30px;
+            margin: 25px 0;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            border: 1px solid #f1f3f4;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .section-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+        }
+        .success-card {
+            background: linear-gradient(135deg, #e8f5e8 0%, #f0fff0 100%);
+            border: 2px solid #28a745;
+        }
+        .warning-card {
+            background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+            border: 2px solid #ffc107;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0;
+            box-shadow: 0 4px 15px rgba(255, 193, 7, 0.2);
+        }
+
+        .info-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .support-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin: 25px 0;
+        }
+
+        .support-item {
+            flex: 1;
+            min-width: 280px;
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            padding: 25px;
+            border-radius: 12px;
+            border: 2px solid #e9ecef;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .support-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            border-color: #dee2e6;
+        }
+        .danger-card {
+            background: linear-gradient(135deg, #f8d7da 0%, #fff5f5 100%);
+            border: 2px solid #dc3545;
+        }
+        .info-card {
+            background: #f8f8f8;
+            border: 1px solid #d0d0d0;
+        }
+        .arabic {
+            direction: rtl;
+            text-align: right;
+        }
+        .english {
+            direction: ltr;
+            text-align: left;
+        }
+        .divider {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #667eea, #764ba2, #4facfe, transparent);
+            margin: 50px 0;
+            border-radius: 2px;
+            position: relative;
+        }
+        .divider::after {
+            content: '✦';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            color: #667eea;
+            padding: 8px 12px;
+            border-radius: 50%;
+            font-size: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .icon-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            font-size: 24px;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+        }
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 25px;
+            font-size: 32px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        h3 {
+            color: #34495e;
+            margin-bottom: 20px;
+            font-size: 22px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        p {
+            margin-bottom: 18px;
+            line-height: 1.8;
+            font-size: 16px;
+            color: #555;
+        }
+        .cta-container {
+            text-align: center;
+            margin: 40px 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            border-radius: 16px;
+            border: 2px dashed #dee2e6;
+        }
+        .button {
+            display: inline-block;
+            background: #2c2c2c;
+            color: white;
+            text-decoration: none;
+            padding: 20px 50px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            border: 2px solid #2c2c2c;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            background: #ffffff;
+            color: #2c2c2c;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+        }
+        .button:active {
+            transform: translateY(-1px) scale(1.02);
+        }
+        .footer {
+            background: #2c2c2c;
+            color: #ffffff;
+            padding: 40px;
+            text-align: center;
+            border-top: 3px solid #000000;
+            font-size: 14px;
+        }
+        .footer p {
+            margin-bottom: 10px;
+            opacity: 0.9;
+        }
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .data-table td {
+            padding: 16px 20px;
+            border-bottom: 1px solid #f1f3f4;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+        .data-table tr:hover td {
+            background-color: #f8f9fa;
+        }
+        .data-table td:first-child {
+            font-weight: 600;
+            width: 40%;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+        }
+        .data-table tr:last-child td {
+            border-bottom: none;
+        }
+        .support-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        .support-item {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            border: 2px solid #e9ecef;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .support-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #28a745, #17a2b8);
+        }
+        .support-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            border-color: #667eea;
+        }
+        .list-styled {
+            list-style: none;
+            padding: 0;
+        }
+        .list-styled li {
+            padding: 12px 0;
+            border-bottom: 1px solid #f1f3f4;
+            position: relative;
+            padding-left: 30px;
+        }
+        .list-styled li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 12px;
+            color: #28a745;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .list-styled li:last-child {
+            border-bottom: none;
+        }
+        .warning {
+            background: linear-gradient(135deg, #fff3cd 0%, #fffbf0 100%);
+            border: 2px solid #ffc107;
+            border-radius: 16px;
+            padding: 30px;
+            margin: 25px 0;
+            color: #856404;
+            box-shadow: 0 8px 25px rgba(255, 193, 7, 0.15);
+        }
+        .warning strong {
+            display: block;
+            margin-bottom: 20px;
+            font-size: 20px;
+            color: #856404;
+        }
+        .warning ul {
+            margin: 20px 0;
+            padding-right: 30px;
+        }
+        .warning li {
+            margin-bottom: 12px;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        table td {
+            padding: 16px 20px;
+            border-bottom: 1px solid #f1f3f4;
+            font-size: 16px;
+        }
+        table td:first-child {
+            font-weight: 600;
+            width: 40%;
+            color: #2c3e50;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                border-radius: 15px;
+            }
+            .header {
+                padding: 40px 25px;
+            }
+            .header h1 {
+                font-size: 28px;
+            }
+            .content {
+                padding: 30px 25px;
+            }
+            .section-card {
+                padding: 20px;
+            }
+            h2 {
+                font-size: 26px;
+            }
+            .button {
+                padding: 16px 35px;
+                font-size: 16px;
+            }
+            .data-table td {
+                padding: 12px 15px;
+                font-size: 14px;
+            }
+            .support-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-content">
+                <div class="logo">✓</div>
+                <h1>فرصتي - Forsate</h1>
+                <p>منصة المسابقات والجوائز الرائدة - Leading Competitions & Prizes Platform</p>
+            </div>
+        </div>
+
+        <div class="content">
+            <!-- Arabic Section -->
+            <div class="arabic">
+                <div class="section-card">
+                    <div class="icon-badge">🔐</div>
+                    <h2>تأكيد البريد الإلكتروني</h2>
+                    <p>مرحباً <strong>{{organizationName}}</strong>،</p>
+                    <p>شكراً لك على التسجيل في منصة فرصتي! تم إنشاء حساب منظمتك بنجاح ونحن بحاجة إلى تأكيد عنوان بريدك الإلكتروني لإكمال عملية التسجيل.</p>
+                </div>
+
+                <!-- Registration Details -->
+                <div class="section-card success-card">
+                    <h3><span class="icon-badge" style="width: 30px; height: 30px; font-size: 16px; margin: 0 10px 0 0;">📋</span> تفاصيل التسجيل</h3>
+                    <table class="data-table">
+                        <tr>
+                            <td>اسم المنظمة:</td>
+                            <td>{{organizationName}}</td>
+                        </tr>
+                        <tr>
+                            <td>البريد الإلكتروني:</td>
+                            <td>{{organizationEmail}}</td>
+                        </tr>
+                        <tr>
+                            <td>تاريخ التسجيل:</td>
+                            <td>{{registrationDate}}</td>
+                        </tr>
+                        <tr>
+                            <td>رقم التسجيل:</td>
+                            <td>{{registrationNumber}}</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Verification Instructions -->
+                <div class="section-card warning-card">
+                    <h3><span class="icon-badge" style="width: 30px; height: 30px; font-size: 16px; margin: 0 10px 0 0; background: linear-gradient(135deg, #ffc107, #ff8c00);">📝</span> تعليمات التأكيد</h3>
+                    <p>لتأكيد عنوان بريدك الإلكتروني وتفعيل حساب منظمتك، يرجى اتباع الخطوات التالية:</p>
+                    <ul class="list-styled" style="direction: rtl; text-align: right;">
+                        <li>انقر على زر "تأكيد البريد الإلكتروني" أدناه</li>
+                        <li>ستتم إعادة توجيهك إلى صفحة التأكيد</li>
+                        <li>بعد التأكيد، ستتغير حالة حسابك إلى "في انتظار الموافقة"</li>
+                        <li>سيقوم فريقنا بمراجعة طلبك خلال 24-48 ساعة</li>
+                    </ul>
+                </div>
+
+                <div class="cta-container">
+                    <a href="{{verificationUrlAr}}" class="button">✅ تأكيد البريد الإلكتروني</a>
+                    <p style="margin-top: 20px; color: #6c757d; font-size: 14px;">انقر على الزر أعلاه لتأكيد عنوان بريدك الإلكتروني</p>
+                </div>
+
+                <!-- Security Notice -->
+                <div class="section-card danger-card">
+                    <h3><span class="icon-badge" style="width: 30px; height: 30px; font-size: 16px; margin: 0 10px 0 0; background: linear-gradient(135deg, #dc3545, #c82333);">🔒</span> إشعار أمني</h3>
+                    <p><strong>إذا تلقيت هذا البريد الإلكتروني بالخطأ:</strong></p>
+                    <ul class="list-styled" style="direction: rtl; text-align: right;">
+                        <li>يرجى حذف هذا البريد الإلكتروني فوراً</li>
+                        <li>لا تنقر على أي روابط في هذا البريد</li>
+                        <li>إذا كنت قد سجلت فعلاً لحساب منظمة، يرجى تأكيد بريدك الإلكتروني بالنقر على الرابط أعلاه</li>
+                    </ul>
+                </div>
+
+                <div class="warning">
+                    <strong>⚠️ مهم - انتبه لانتهاء الصلاحية:</strong>
+                    <ul>
+                        <li>🕐 هذا الرابط صالح لمدة {{expiryHours}} ساعة فقط من وقت الإرسال</li>
+                        <li>📅 تاريخ انتهاء الصلاحية: {{expirationDate}}</li>
+                        <li>🔄 إذا انتهت صلاحية الرابط، يمكنك طلب رابط جديد من صفحة إعادة الإرسال</li>
+                        <li>✅ بعد تأكيد البريد الإلكتروني، ستحتاج إلى انتظار موافقة الإدارة</li>
+                        <li>📧 سيتم إشعارك عبر البريد الإلكتروني عند الموافقة على طلبك</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- English Section -->
+            <div class="english">
+                <div class="section-card">
+                    <div class="icon-badge">🔐</div>
+                    <h2>Email Verification</h2>
+                    <p>Hello <strong>{{organizationName}}</strong>,</p>
+                    <p>Thank you for registering with Forsate! Your organization account has been successfully created and we need to verify your email address to complete the registration process.</p>
+                </div>
+
+                <!-- Registration Details -->
+                <div class="section-card success-card">
+                    <h3><span class="icon-badge" style="width: 30px; height: 30px; font-size: 16px; margin: 0 10px 0 0;">📋</span> Registration Details</h3>
+                    <table class="data-table">
+                        <tr>
+                            <td>Organization Name:</td>
+                            <td>{{organizationName}}</td>
+                        </tr>
+                        <tr>
+                            <td>Email Address:</td>
+                            <td>{{organizationEmail}}</td>
+                        </tr>
+                        <tr>
+                            <td>Registration Date:</td>
+                            <td>{{registrationDateEn}}</td>
+                        </tr>
+                        <tr>
+                            <td>Registration Number:</td>
+                            <td>{{registrationNumber}}</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Verification Instructions -->
+                <div class="section-card warning-card">
+                    <h3><span class="icon-badge" style="width: 30px; height: 30px; font-size: 16px; margin: 0 10px 0 0; background: linear-gradient(135deg, #ffc107, #ff8c00);">📝</span> Verification Instructions</h3>
+                    <p>To verify your email address and activate your organization account, please follow these steps:</p>
+                    <ul class="list-styled">
+                        <li>Click the "Verify Email Address" button below</li>
+                        <li>You will be redirected to the verification page</li>
+                        <li>After verification, your account status will change to "Pending Approval"</li>
+                        <li>Our team will review your application within 24-48 hours</li>
+                    </ul>
+                </div>
+
+                <div class="cta-container">
+                    <a href="{{verificationUrl}}" class="button">✅ Verify Email Address</a>
+                    <p style="margin-top: 20px; color: #6c757d; font-size: 14px;">Click the button above to verify your email address</p>
+                </div>
+
+                <!-- Security Notice -->
+                <div class="section-card danger-card">
+                    <h3><span class="icon-badge" style="width: 30px; height: 30px; font-size: 16px; margin: 0 10px 0 0; background: linear-gradient(135deg, #dc3545, #c82333);">🔒</span> Security Notice</h3>
+                    <p><strong>If you received this email by mistake:</strong></p>
+                    <ul class="list-styled">
+                        <li>Please delete this email immediately</li>
+                        <li>Do not click on any links in this email</li>
+                        <li>If you did register for an organization account, please confirm your email by clicking the link above</li>
+                    </ul>
+                </div>
+
+                <div class="warning">
+                    <strong>⚠️ Important - Expiration Notice:</strong>
+                    <ul>
+                        <li>🕐 This link is valid for {{expiryHours}} hours only from the time of sending</li>
+                        <li>📅 Expiration date: {{expirationDateEn}}</li>
+                        <li>🔄 If the link expires, you can request a new one from the resend verification page</li>
+                        <li>✅ After email verification, you'll need to wait for admin approval</li>
+                        <li>📧 You'll be notified via email when your application is approved</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Support Section -->
+            <div class="divider"></div>
+            <div class="section-card info-card">
+                <div style="text-align: center;">
+                    <div class="icon-badge" style="background: linear-gradient(135deg, #17a2b8, #138496); margin: 0 auto 20px;">🆘</div>
+                    <h3 style="margin-top: 0; color: #0c5460;">Need Help? تحتاج مساعدة؟</h3>
+                </div>
+
+                <div class="support-grid">
+                    <div class="support-item">
+                        <div class="icon-badge" style="width: 40px; height: 40px; font-size: 20px; margin: 0 auto 15px; background: linear-gradient(135deg, #28a745, #20c997);">📧</div>
+                        <h4 style="margin: 0 0 10px 0; color: #28a745;">Email Support</h4>
+                        <p style="margin: 5px 0; color: #6c757d;">English & العربية</p>
+                        <a href="mailto:{{supportEmail}}" style="color: #28a745; text-decoration: none; font-weight: bold; font-size: 16px;">{{supportEmail}}</a>
+                    </div>
+
+                    <div class="support-item">
+                        <div class="icon-badge" style="width: 40px; height: 40px; font-size: 20px; margin: 0 auto 15px; background: linear-gradient(135deg, #17a2b8, #138496);">🕐</div>
+                        <h4 style="margin: 0 0 10px 0; color: #17a2b8;">Response Time</h4>
+                        <p style="margin: 5px 0; color: #6c757d;">وقت الاستجابة</p>
+                        <span style="color: #17a2b8; font-weight: bold; font-size: 16px;">24-48 hours / ساعة</span>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px; padding: 25px; background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border-radius: 12px; border: 2px dashed #dee2e6;">
+                    <h4 style="margin-top: 0; color: #495057; text-align: center;">📋 Common Issues / المشاكل الشائعة</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                        <div style="text-align: center; padding: 15px; background: white; border-radius: 8px; border: 1px solid #e9ecef;">
+                            <div style="font-size: 24px; margin-bottom: 10px;">📬</div>
+                            <p style="margin: 0; font-size: 14px; color: #6c757d;">Email not received<br>لم أستلم البريد الإلكتروني</p>
+                        </div>
+                        <div style="text-align: center; padding: 15px; background: white; border-radius: 8px; border: 1px solid #e9ecef;">
+                            <div style="font-size: 24px; margin-bottom: 10px;">⏰</div>
+                            <p style="margin: 0; font-size: 14px; color: #6c757d;">Verification link expired<br>انتهت صلاحية رابط التأكيد</p>
+                        </div>
+                        <div style="text-align: center; padding: 15px; background: white; border-radius: 8px; border: 1px solid #e9ecef;">
+                            <div style="font-size: 24px; margin-bottom: 10px;">✅</div>
+                            <p style="margin: 0; font-size: 14px; color: #6c757d;">Account approval status<br>حالة موافقة الحساب</p>
+                        </div>
+                        <div style="text-align: center; padding: 15px; background: white; border-radius: 8px; border: 1px solid #e9ecef;">
+                            <div style="font-size: 24px; margin-bottom: 10px;">🔧</div>
+                            <p style="margin: 0; font-size: 14px; color: #6c757d;">Technical support<br>الدعم الفني</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 25px; padding: 20px; background: linear-gradient(135deg, #e9ecef 0%, #f8f9fa 100%); border-radius: 12px;">
+                    <p style="margin: 0; color: #495057; font-size: 14px; line-height: 1.6;">
+                        <strong>🕒 Support Hours / ساعات الدعم</strong><br>
+                        Our support team is available Monday to Friday, 9 AM to 6 PM (Jordan Time)<br>
+                        فريق الدعم متاح من الاثنين إلى الجمعة، 9 صباحاً إلى 6 مساءً (توقيت الأردن)
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 Forsate - فرصتي. All rights reserved. جميع الحقوق محفوظة.</p>
+            <p>This is an automated message, please do not reply to this email.</p>
+            <p>هذه رسالة تلقائية، يرجى عدم الرد على هذا البريد الإلكتروني.</p>
+        </div>
+    </div>
+</body>
+</html>

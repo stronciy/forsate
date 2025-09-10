@@ -1,0 +1,29 @@
+{
+  "hero": {
+    "title": "Your Chance to Win Your Dreams",
+    "subtitle": "We're changing the way marketing works. At FORSATE.com, your dreams are our mission",
+    "discoverOpportunities": "Discover Opportunities",
+    "organizationLogin": "Organization Login"
+  },
+  "stats": {
+    "prizesInJod": "JOD in Prizes",
+    "happyWinners": "Happy Winners",
+    "customerSupport": "Customer Support"
+  },
+  "features": {
+    "title": "Why Choose Us?",
+    "subtitle": "We turn your dreams into reality with unmatched transparency and security",
+    "safeSecure": {
+      "title": "Safe & Secure",
+      "description": "All transactions are protected with the latest security technology"
+    },
+    "amazingPrizes": {
+      "title": "Amazing Prizes",
+      "description": "Valuable prizes including cars, real estate, and cash"
+    },
+    "fullTransparency": {
+      "title": "Full Transparency",
+      "description": "All draws are live and recorded for public viewing"
+    }
+  }
+}

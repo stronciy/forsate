@@ -1,0 +1,11 @@
+{
+  "user_registered": "User registered successfully. Please verify your email.",
+  "login_successful": "Login successful",
+  "email_verified": "Email verified successfully",
+  "verification_sent": "Verification link sent to your email",
+  "password_reset_sent": "If the email exists, you will receive a password reset link",
+  "password_reset_sent_confirmed": "Password reset link sent to your email",
+  "password_reset_success": "Password reset successfully",
+  "logout_successful": "Logged out successfully",
+  "USER_REGISTERED_VERIFY_EMAIL": "User registered successfully. Please verify your email."
+}

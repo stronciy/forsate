@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organization Approved - فرصتي</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c2c2c;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e0e0e0;
+        }
+        .header {
+            background: #2c2c2c;
+            color: #ffffff;
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 3px solid #000000;
+        }
+        .header h1 {
+            margin: 0 0 10px 0;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        .header p {
+            margin: 0;
+            font-size: 16px;
+            color: #cccccc;
+        }
+        .content {
+            background: #ffffff;
+            padding: 40px 30px;
+        }
+        .success {
+            background: #f8f8f8;
+            border: 2px solid #2c2c2c;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+        .button {
+            display: inline-block;
+            background: #2c2c2c;
+            color: #ffffff;
+            padding: 18px 40px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 25px 0;
+            font-weight: 600;
+            font-size: 16px;
+            border: 2px solid #2c2c2c;
+            transition: all 0.3s ease;
+        }
+        .button:hover {
+            background: #ffffff;
+            color: #2c2c2c;
+        }
+        .footer {
+            background: #2c2c2c;
+            color: #ffffff;
+            text-align: center;
+            padding: 30px;
+            border-top: 3px solid #000000;
+        }
+        .footer p {
+            margin: 5px 0;
+            font-size: 14px;
+            color: #cccccc;
+        }
+        .arabic {
+            direction: rtl;
+            text-align: right;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .english {
+            direction: ltr;
+            text-align: left;
+        }
+        .divider {
+            border-top: 2px solid #e0e0e0;
+            margin: 40px 0;
+        }
+        .feature-list {
+            background: #f8f8f8;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #2c2c2c;
+            margin: 20px 0;
+        }
+        .feature-list ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .feature-list li {
+            margin: 8px 0;
+            color: #2c2c2c;
+        }
+        .support-section {
+            background: #f8f8f8;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #d0d0d0;
+        }
+        .support-section a {
+            color: #2c2c2c;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .support-section a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✓ تم اعتماد منظمتك</h1>
+            <p>Organization Approved Successfully</p>
+        </div>
+        
+        <div class="content">
+            <div class="arabic">
+                <div class="success">
+                    <h2>✓ تم اعتماد منظمتك بنجاح</h2>
+                    <p><strong>اسم المنظمة:</strong> {{organizationName}}</p>
+                    <p><strong>رقم التسجيل:</strong> {{registrationNumber}}</p>
+                    <p><strong>تاريخ الاعتماد:</strong> {{approvalDate}}</p>
+                </div>
+                
+                <p>عزيزي/عزيزتي {{contactName}},</p>
+                
+                <p>يسعدنا أن نبلغكم بأن منظمتكم <strong>{{organizationName}}</strong> قد تم اعتمادها بنجاح في منصة فرصتي.</p>
+                
+                <div class="feature-list">
+                    <p><strong>يمكنكم الآن الاستفادة من الخدمات التالية:</strong></p>
+                    <ul>
+                        <li>إنشاء وإدارة المسابقات الإبداعية</li>
+                        <li>الوصول إلى لوحة التحكم المتقدمة</li>
+                        <li>عرض وإدارة المشاركات والمتسابقين</li>
+                        <li>تتبع الإحصائيات والتقارير التفصيلية</li>
+                        <li>إدارة الجوائز والمكافآت</li>
+                    </ul>
+                </div>
+                
+                <div style="text-align: center;">
+                    <a href="{{loginUrl}}" class="button">دخول إلى لوحة التحكم</a>
+                </div>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <div class="english">
+                <div class="success">
+                    <h2>✓ Organization Successfully Approved</h2>
+                    <p><strong>Organization Name:</strong> {{organizationName}}</p>
+                    <p><strong>Registration Number:</strong> {{registrationNumber}}</p>
+                    <p><strong>Approval Date:</strong> {{approvalDate}}</p>
+                </div>
+                
+                <p>Dear {{contactName}},</p>
+                
+                <p>We are pleased to inform you that your organization <strong>{{organizationName}}</strong> has been successfully approved on the Forsati platform.</p>
+                
+                <div class="feature-list">
+                    <p><strong>You now have access to the following services:</strong></p>
+                    <ul>
+                        <li>Create and manage creative competitions</li>
+                        <li>Access advanced organization dashboard</li>
+                        <li>View and manage submissions and participants</li>
+                        <li>Track detailed statistics and reports</li>
+                        <li>Manage prizes and rewards</li>
+                    </ul>
+                </div>
+                
+                <div style="text-align: center;">
+                    <a href="{{loginUrl}}" class="button">Access Dashboard</a>
+                </div>
+            </div>
+            
+            <div class="support-section">
+                <h3>Need Help?</h3>
+                <p>Our support team is here to assist you with any questions or technical issues.</p>
+                <p>Contact us: <a href="mailto:support@forsati.com">support@forsati.com</a></p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>فرصتي - منصة المسابقات الإبداعية</strong></p>
+            <p><strong>Forsati - Creative Competitions Platform</strong></p>
+            <p>© 2024 Forsati. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<svg width="200" height="80" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bankGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="40" cy="40" r="30" fill="url(#bankGradient)" stroke="#ffffff" stroke-width="2"/>
+  
+  <!-- Bank building icon -->
+  <rect x="25" y="25" width="30" height="20" fill="#ffffff" rx="2"/>
+  <rect x="27" y="30" width="3" height="10" fill="url(#bankGradient)"/>
+  <rect x="32" y="30" width="3" height="10" fill="url(#bankGradient)"/>
+  <rect x="37" y="30" width="3" height="10" fill="url(#bankGradient)"/>
+  <rect x="42" y="30" width="3" height="10" fill="url(#bankGradient)"/>
+  <rect x="47" y="30" width="3" height="10" fill="url(#bankGradient)"/>
+  <rect x="25" y="45" width="30" height="3" fill="#ffffff"/>
+  
+  <!-- Text -->
+  <text x="85" y="30" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e40af">JORDAN BANK</text>
+  <text x="85" y="50" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">Investment & Finance</text>
+  
+  <!-- Arabic text -->
+  <text x="85" y="65" font-family="Arial, sans-serif" font-size="10" fill="#9ca3af" direction="rtl">بنك الأردن للاستثمار والتمويل</text>
+</svg>

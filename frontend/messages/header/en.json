@@ -1,0 +1,25 @@
+{
+  "logo": "Forsate",
+  "navigation": {
+    "home": "Home",
+    "opportunities": "Opportunities",
+    "underDraw": "Under Draw",
+    "winners": "Winners",
+    "history": "History",
+    "howItWorks": "How It Works"
+  },
+  "language": {
+    "switchTo": "العربية"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out"
+  },
+  "userMenu": {
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "myTickets": "My Tickets",
+    "transactions": "Transactions"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "server_error": "Internal server error",
+  "invalid_request": "Invalid request",
+  "unauthorized": "Unauthorized access",
+  "forbidden": "Access forbidden",
+  "not_found": "Resource not found",
+  "validation_error": "Validation error",
+  "database_error": "Database error",
+  "success": "Operation completed successfully"
+}

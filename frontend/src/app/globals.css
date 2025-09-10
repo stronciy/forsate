@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', sans-serif;
+    --font-poppins: 'Poppins', sans-serif;
+    --font-rubik: 'Rubik', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-body {
+    font-family: var(--font-inter);
+  }
+
+  .font-headline {
+    font-family: var(--font-poppins);
+  }
+
+  .font-arabic {
+    font-family: var(--font-rubik);
+  }
+
+  .font-arabic-headline {
+    font-family: var(--font-rubik);
+  }
+
+  /* Default headings for English */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-poppins);
+    font-weight: 600;
+  }
+
+  /* Arabic headings */
+  [dir="rtl"] h1,
+  [dir="rtl"] h2,
+  [dir="rtl"] h3,
+  [dir="rtl"] h4,
+  [dir="rtl"] h5,
+  [dir="rtl"] h6 {
+    font-family: var(--font-rubik);
+    font-weight: 600;
+  }
+
+  /* Text truncation utilities */
+  .truncate-title {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  /* Ensure equal height cards */
+  .card-grid {
+    display: grid;
+    grid-template-rows: 1fr;
+  }
+}
+
+body {
+  font-family: inherit;
+  background-color: #f8fafc;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom styles from original design */
+.bg-background {
+  background-color: #f8fafc;
+}
+
+.bg-surface {
+  background-color: #f1f5f9;
+}
+
+.text-primary {
+  color: #3b82f6;
+}
+
+.text-secondary-600 {
+  color: #475569;
+}
+
+.text-secondary-800 {
+  color: #1e293b;
+}
+
+.text-accent {
+  color: #f59e0b;
+}
+
+.text-success {
+  color: #10b981;
+}
+
+.text-gradient-primary {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold py-3 px-6 rounded-lg transition-colors duration-200;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-gray-100;
+}
+
+.card-hover {
+  @apply hover:shadow-md transition-shadow duration-200;
+}
+
+.shadow-soft {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+/* RTL Support */
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .text-right {
+  text-align: left;
+}
+
+[dir="rtl"] .ml-auto {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir="rtl"] .mr-auto {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+/* Arabic font improvements */
+.font-tajawal {
+  font-family: var(--font-tajawal), sans-serif;
+}
+
+.font-inter {
+  font-family: var(--font-inter), sans-serif;
+}
+
+/* Live Activity Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeInDown {
+  animation: fadeInDown 0.5s ease-out;
+}

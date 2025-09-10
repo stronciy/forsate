@@ -1,0 +1,23 @@
+{
+  "title": "إكمال الملف الشخصي",
+  "subtitle": "يرجى إكمال المعلومات المطلوبة للوصول إلى جميع ميزات المنصة",
+  "loading": "جاري التحميل...",
+  "notAuthorized": "غير مصرح لك بالوصول",
+  "profileError": "حدث خطأ أثناء إكمال الملف الشخصي",
+  "connectionError": "حدث خطأ في الاتصال",
+  "successMessage": "✅ تم إكمال الملف الشخصي بنجاح! جاري التوجيه...",
+  "firstName": "الاسم الأول",
+  "firstNamePlaceholder": "أحمد",
+  "lastName": "اسم العائلة",
+  "lastNamePlaceholder": "محمد",
+  "phone": "رقم الهاتف",
+  "dateOfBirth": "تاريخ الميلاد",
+  "gender": "الجنس",
+  "selectGender": "اختر الجنس",
+  "male": "ذكر",
+  "female": "أنثى",
+  "other": "آخر",
+  "saving": "جاري الحفظ...",
+  "completeProfile": "إكمال الملف الشخصي",
+  "signOut": "تسجيل الخروج"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Organization Login",
+  "subtitle": "Sign in to your organization control panel",
+  "languageSwitcher": "العربية",
+  "form": {
+    "email": {
+      "label": "Email Address",
+      "placeholder": "organization@example.com"
+    },
+    "password": {
+      "label": "Password"
+    },
+    "submitButton": {
+      "loading": "Signing in...",
+      "default": "Sign In"
+    },
+    "forgotPassword": "Forgot your password?"
+  },
+  "messages": {
+    "registrationSuccess": {
+      "title": "Registration Successful!",
+      "description": "Your registration request has been submitted for review. You will be notified when your account is approved and activated."
+    },
+    "passwordResetSuccess": {
+      "title": "Password Reset Successful!",
+      "description": "Your password has been successfully reset. You can now login with your new password."
+    }
+  },
+  "links": {
+    "register": "Don't have an account? Register your organization",
+    "backToMain": "← Back to Main Site"
+  }
+}

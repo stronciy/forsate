@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4ECDC4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#45B7D1;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="starGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="80" cy="60" r="30" fill="white" opacity="0.2"/>
+  <circle cx="320" cy="80" r="25" fill="white" opacity="0.3"/>
+  <circle cx="50" cy="200" r="20" fill="white" opacity="0.2"/>
+  <circle cx="350" cy="220" r="35" fill="white" opacity="0.1"/>
+  
+  <!-- Main trophy -->
+  <g transform="translate(200,150)">
+    <!-- Trophy base -->
+    <rect x="-30" y="40" width="60" height="15" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+    <rect x="-25" y="30" width="50" height="15" fill="#A0522D" stroke="#8B4513" stroke-width="1"/>
+    
+    <!-- Trophy stem -->
+    <rect x="-8" y="10" width="16" height="25" fill="#DAA520" stroke="#B8860B" stroke-width="1"/>
+    
+    <!-- Trophy cup -->
+    <ellipse cx="0" cy="0" rx="25" ry="15" fill="#FFD700" stroke="#DAA520" stroke-width="2"/>
+    <ellipse cx="0" cy="-5" rx="20" ry="12" fill="#FFF8DC" stroke="#DAA520" stroke-width="1"/>
+    
+    <!-- Trophy handles -->
+    <ellipse cx="-30" cy="0" rx="8" ry="12" fill="none" stroke="#DAA520" stroke-width="3"/>
+    <ellipse cx="30" cy="0" rx="8" ry="12" fill="none" stroke="#DAA520" stroke-width="3"/>
+  </g>
+  
+  <!-- Stars around trophy -->
+  <g fill="url(#starGradient)">
+    <polygon points="150,80 155,90 165,90 157,97 160,107 150,100 140,107 143,97 135,90 145,90" />
+    <polygon points="250,70 255,80 265,80 257,87 260,97 250,90 240,97 243,87 235,80 245,80" />
+    <polygon points="120,120 125,130 135,130 127,137 130,147 120,140 110,147 113,137 105,130 115,130" />
+    <polygon points="280,110 285,120 295,120 287,127 290,137 280,130 270,137 273,127 265,120 275,120" />
+    <polygon points="170,200 175,210 185,210 177,217 180,227 170,220 160,227 163,217 155,210 165,210" />
+    <polygon points="230,190 235,200 245,200 237,207 240,217 230,210 220,217 223,207 215,200 225,200" />
+  </g>
+  
+  <!-- Confetti -->
+  <rect x="100" y="50" width="4" height="4" fill="#FF69B4" transform="rotate(45 102 52)"/>
+  <rect x="300" y="40" width="4" height="4" fill="#00CED1" transform="rotate(30 302 42)"/>
+  <rect x="80" y="120" width="4" height="4" fill="#FFD700" transform="rotate(60 82 122)"/>
+  <rect x="320" y="140" width="4" height="4" fill="#FF6347" transform="rotate(15 322 142)"/>
+  <rect x="60" y="180" width="4" height="4" fill="#9370DB" transform="rotate(75 62 182)"/>
+  <rect x="340" y="200" width="4" height="4" fill="#32CD32" transform="rotate(45 342 202)"/>
+  
+  <!-- Ribbons -->
+  <path d="M 50 250 Q 100 230 150 250 Q 200 270 250 250 Q 300 230 350 250" 
+        stroke="#FF1493" stroke-width="4" fill="none" opacity="0.8"/>
+  <path d="M 70 260 Q 120 240 170 260 Q 220 280 270 260 Q 320 240 370 260" 
+        stroke="#00BFFF" stroke-width="4" fill="none" opacity="0.8"/>
+  
+  <!-- Title text -->
+  <text x="200" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white" stroke="#333" stroke-width="1">DREAM DRAW</text>
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" stroke="#333" stroke-width="1">Win Amazing Prizes!</text>
+</svg>

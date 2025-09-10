@@ -1,0 +1,20 @@
+{
+  "backToProfile": "Back to Profile",
+  "accountSettings": "Account Settings",
+  "security": "Security",
+  "phone": "Phone",
+  "dangerZone": "Danger Zone",
+  "securitySettings": "Security Settings",
+  "password": "Password",
+  "changePassword": "Change your password",
+  "change": "Change",
+  "phoneSettings": "Phone Settings",
+  "phoneNumber": "Phone Number",
+  "noPhoneAdded": "No phone number added",
+  "verified": "Verified",
+  "notVerified": "Not Verified",
+  "verify": "Verify",
+  "deleteAccount": "Delete Account",
+  "deleteAccountDescription": "Permanently delete your account. This action cannot be undone.",
+  "delete": "Delete"
+}

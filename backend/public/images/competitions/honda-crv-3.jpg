@@ -1,0 +1,30 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+        <!-- Sky -->
+        <rect width="800" height="300" fill="#87CEEB"/>
+        <!-- Ground -->
+        <rect y="300" width="800" height="300" fill="#90EE90"/>
+        <!-- SUV rear view -->
+        <rect x="250" y="250" width="300" height="120" fill="#8B0000"/>
+        <!-- Roof -->
+        <rect x="270" y="220" width="260" height="30" fill="#8B0000"/>
+        <!-- Rear window -->
+        <rect x="290" y="230" width="220" height="20" fill="#87CEEB"/>
+        <!-- Tailgate -->
+        <rect x="260" y="280" width="280" height="90" fill="#8B0000"/>
+        <rect x="280" y="300" width="240" height="50" fill="#A52A2A"/>
+        <!-- Taillights -->
+        <rect x="270" y="320" width="20" height="30" fill="#FF0000"/>
+        <rect x="510" y="320" width="20" height="30" fill="#FF0000"/>
+        <!-- License plate area -->
+        <rect x="360" y="340" width="80" height="20" fill="#FFFFFF"/>
+        <text x="400" y="352" font-family="Arial" font-size="8" fill="#000000" text-anchor="middle">HONDA</text>
+        <!-- Wheels -->
+        <circle cx="300" cy="390" r="30" fill="#2F4F4F"/>
+        <circle cx="300" cy="390" r="20" fill="#C0C0C0"/>
+        <circle cx="500" cy="390" r="30" fill="#2F4F4F"/>
+        <circle cx="500" cy="390" r="20" fill="#C0C0C0"/>
+        <!-- Spare tire -->
+        <circle cx="400" cy="340" r="15" fill="#2F4F4F"/>
+        <!-- Text -->
+        <text x="400" y="550" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2C3E50" text-anchor="middle">Rear View</text>
+      </svg>

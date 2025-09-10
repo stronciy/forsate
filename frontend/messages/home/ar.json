@@ -1,0 +1,29 @@
+{
+  "hero": {
+    "title": "فرصتك للفوز بأحلامك",
+    "subtitle": "نحن نغير طريقة عمل التسويق. في FORSATE.com، أحلامكم هي مهمتنا",
+    "discoverOpportunities": "اكتشف الفرص",
+    "organizationLogin": "دخول المنظمات"
+  },
+  "stats": {
+    "prizesInJod": "دينار أردني في الجوائز",
+    "happyWinners": "فائز سعيد",
+    "customerSupport": "دعم العملاء"
+  },
+  "features": {
+    "title": "لماذا تختارنا؟",
+    "subtitle": "نحول أحلامكم إلى حقيقة بشفافية وأمان لا مثيل لهما",
+    "safeSecure": {
+      "title": "آمن وموثوق",
+      "description": "جميع المعاملات محمية بأحدث تقنيات الأمان"
+    },
+    "amazingPrizes": {
+      "title": "جوائز مذهلة",
+      "description": "جوائز قيمة تشمل السيارات والعقارات والنقد"
+    },
+    "fullTransparency": {
+      "title": "شفافية كاملة",
+      "description": "جميع السحوبات مباشرة ومسجلة للجمهور"
+    }
+  }
+}

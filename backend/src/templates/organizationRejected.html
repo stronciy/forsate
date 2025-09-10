@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organization Application Update - فرصتي</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: linear-gradient(135deg, #dc3545 0%, #c82333 100%); color: white; padding: 30px; text-align: center; border-radius: 10px 10px 0 0; }
+        .content { background: #f8f9fa; padding: 30px; border-radius: 0 0 10px 10px; }
+        .button { display: inline-block; background: #007bff; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; margin: 20px 0; font-weight: bold; }
+        .button:hover { background: #0056b3; }
+        .footer { text-align: center; margin-top: 30px; padding: 20px; color: #666; font-size: 14px; }
+        .arabic { direction: rtl; text-align: right; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .english { direction: ltr; text-align: left; }
+        .divider { border-top: 2px solid #e9ecef; margin: 30px 0; }
+        .warning { background: #f8d7da; border: 1px solid #f5c6cb; padding: 15px; border-radius: 5px; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>📋 فرصتي - Forsate</h1>
+            <p>تحديث حالة الطلب - Application Status Update</p>
+        </div>
+
+        <div class="content">
+            <!-- Arabic Section -->
+            <div class="arabic">
+                <h2>📝 تحديث حول طلب التسجيل</h2>
+                <p>عزيزي <strong>{{organizationName}}</strong>،</p>
+                
+                <div class="warning">
+                    <p><strong>⚠️ تحديث مهم:</strong> نأسف لإبلاغك أنه لم يتم قبول طلب تسجيل منظمتك في منصة فرصتي في الوقت الحالي.</p>
+                </div>
+
+                {{#if reason}}
+                <p><strong>سبب القرار:</strong></p>
+                <p style="background: #fff; padding: 15px; border-left: 4px solid #dc3545; margin: 15px 0;">{{reason}}</p>
+                {{/if}}
+
+                <p><strong>ماذا يمكنك فعله الآن:</strong></p>
+                <ul>
+                    <li>📞 تواصل مع فريق الدعم للحصول على مزيد من التوضيحات</li>
+                    <li>📋 راجع متطلبات التسجيل وقم بتحديث معلوماتك</li>
+                    <li>🔄 يمكنك إعادة تقديم الطلب بعد معالجة الملاحظات</li>
+                </ul>
+
+                <p>نحن نقدر اهتمامك بمنصة فرصتي ونتطلع إلى العمل معك في المستقبل.</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- English Section -->
+            <div class="english">
+                <h2>📝 Registration Application Update</h2>
+                <p>Dear <strong>{{organizationName}}</strong>,</p>
+                
+                <div class="warning">
+                    <p><strong>⚠️ Important Update:</strong> We regret to inform you that your organization registration application for Forsate platform has not been approved at this time.</p>
+                </div>
+
+                {{#if reason}}
+                <p><strong>Reason for decision:</strong></p>
+                <p style="background: #fff; padding: 15px; border-left: 4px solid #dc3545; margin: 15px 0;">{{reason}}</p>
+                {{/if}}
+
+                <p><strong>What you can do now:</strong></p>
+                <ul>
+                    <li>📞 Contact our support team for further clarification</li>
+                    <li>📋 Review registration requirements and update your information</li>
+                    <li>🔄 You may resubmit your application after addressing the feedback</li>
+                </ul>
+
+                <p>We appreciate your interest in Forsate platform and look forward to working with you in the future.</p>
+            </div>
+
+            <!-- Support Section -->
+            <div class="divider"></div>
+            <div style="text-align: center;">
+                <p><strong>Need assistance? تحتاج مساعدة؟</strong></p>
+                <p>Contact our support team: <a href="mailto:{{supportEmail}}">{{supportEmail}}</a></p>
+                <p>تواصل مع فريق الدعم: <a href="mailto:{{supportEmail}}">{{supportEmail}}</a></p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 Forsate - فرصتي. All rights reserved. جميع الحقوق محفوظة.</p>
+            <p>This is an automated message, please do not reply to this email.</p>
+            <p>هذه رسالة تلقائية، يرجى عدم الرد على هذا البريد الإلكتروني.</p>
+        </div>
+    </div>
+</body>
+</html>

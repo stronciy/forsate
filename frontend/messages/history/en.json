@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "title": "Opportunity History - Forsate",
+    "description": "Discover the history of completed draws and winners on Forsate opportunity platform"
+  },
+  "header": {
+    "title": "Opportunity History",
+    "subtitle": "History",
+    "description": "Browse all completed draws and winners who achieved their dreams with us"
+  },
+  "completedOpportunities": {
+    "title": "Completed Opportunities",
+    "loadMore": "Load More"
+  },
+  "newsletter": {
+    "title": "Don't Miss Future Opportunities",
+    "description": "Subscribe to our newsletter to be the first to know about new draws",
+    "emailPlaceholder": "Enter your email",
+    "subscribe": "Subscribe"
+  }
+}

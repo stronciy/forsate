@@ -1,0 +1,32 @@
+{
+  "title": "Dashboard",
+  "welcome": "Welcome {name}, here's an overview of your account",
+  "loading": "Loading...",
+  "emailVerification": {
+    "verified": "Your email verified!",
+    "verifiedDescription": "You now have access to all features",
+    "notVerified": "Verify Your Email",
+    "description": "Please verify your email to access all features",
+    "sendLink": "Send verification link"
+  },
+  "stats": {
+    "totalTickets": "Total Tickets",
+    "activeTickets": "Active Tickets",
+    "winningTickets": "Winning Tickets",
+    "totalSpent": "Total Spent"
+  },
+  "profile": {
+    "title": "Profile Information",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "memberSince": "Member Since",
+    "editProfile": "Edit Profile"
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "browseCompetitions": "Browse Competitions",
+    "myTickets": "My Tickets",
+    "transactions": "Transactions"
+  }
+}

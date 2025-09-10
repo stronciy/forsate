@@ -1,0 +1,18 @@
+{
+  "title": "Checkout",
+  "orderSummary": "Order Summary",
+  "quantity": "Quantity:",
+  "total": "Total:",
+  "paymentInformation": "Payment Information",
+  "buyerInformation": "Buyer Information",
+  "name": "Name:",
+  "email": "Email:",
+  "phone": "Phone:",
+  "paymentMethod": "Payment Method",
+  "developmentMode": "Development Mode - Direct Purchase",
+  "developmentModeDescription": "Tickets will be created directly without payment processing",
+  "termsAndConditions": "By proceeding, you agree to our Terms of Service and Privacy Policy.",
+  "processing": "Processing...",
+  "buyTickets": "Buy Tickets",
+  "continueShopping": "Continue Shopping"
+}

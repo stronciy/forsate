@@ -1,0 +1,20 @@
+{
+  "backToProfile": "العودة إلى الملف الشخصي",
+  "accountSettings": "إعدادات الحساب",
+  "security": "الأمان",
+  "phone": "الهاتف",
+  "dangerZone": "منطقة الخطر",
+  "securitySettings": "إعدادات الأمان",
+  "password": "كلمة المرور",
+  "changePassword": "تغيير كلمة المرور الخاصة بك",
+  "change": "تغيير",
+  "phoneSettings": "إعدادات الهاتف",
+  "phoneNumber": "رقم الهاتف",
+  "noPhoneAdded": "لم يتم إضافة رقم هاتف",
+  "verified": "مؤكد",
+  "notVerified": "غير مؤكد",
+  "verify": "تأكيد",
+  "deleteAccount": "حذف الحساب",
+  "deleteAccountDescription": "حذف حسابك نهائياً. هذا الإجراء لا يمكن التراجع عنه.",
+  "delete": "حذف"
+}

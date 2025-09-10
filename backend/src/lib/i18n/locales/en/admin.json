@@ -1,0 +1,8 @@
+{
+  "login_successful": "Admin login successful",
+  "invalid_credentials": "Invalid email or password",
+  "logout_successful": "Admin logout successful",
+  "access_denied": "Admin access denied",
+  "session_expired": "Admin session expired",
+  "unauthorized_action": "Unauthorized admin action"
+}

@@ -1,0 +1,41 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+        <!-- Background -->
+        <rect width="800" height="600" fill="#F0F8FF"/>
+        <!-- Floor -->
+        <rect y="450" width="800" height="150" fill="#DEB887"/>
+        <!-- Bed -->
+        <rect x="200" y="300" width="400" height="150" fill="#4682B4"/>
+        <rect x="180" y="280" width="440" height="30" fill="#191970"/>
+        <!-- Pillows -->
+        <rect x="220" y="260" width="60" height="40" fill="#FFFACD" rx="5"/>
+        <rect x="300" y="260" width="60" height="40" fill="#FFFACD" rx="5"/>
+        <rect x="440" y="260" width="60" height="40" fill="#FFFACD" rx="5"/>
+        <rect x="520" y="260" width="60" height="40" fill="#FFFACD" rx="5"/>
+        <!-- Nightstands -->
+        <rect x="100" y="350" width="60" height="100" fill="#8B4513"/>
+        <rect x="640" y="350" width="60" height="100" fill="#8B4513"/>
+        <!-- Lamps -->
+        <rect x="125" y="320" width="10" height="30" fill="#8B4513"/>
+        <ellipse cx="130" cy="310" rx="15" ry="10" fill="#FFFACD"/>
+        <rect x="665" y="320" width="10" height="30" fill="#8B4513"/>
+        <ellipse cx="670" cy="310" rx="15" ry="10" fill="#FFFACD"/>
+        <!-- Window -->
+        <rect x="50" y="50" width="200" height="150" fill="#87CEEB" stroke="#4682B4" stroke-width="3"/>
+        <line x1="150" y1="50" x2="150" y2="200" stroke="#4682B4" stroke-width="2"/>
+        <line x1="50" y1="125" x2="250" y2="125" stroke="#4682B4" stroke-width="2"/>
+        <!-- Curtains -->
+        <rect x="30" y="50" width="20" height="150" fill="#DC143C"/>
+        <rect x="250" y="50" width="20" height="150" fill="#DC143C"/>
+        <!-- Dresser -->
+        <rect x="500" y="100" width="150" height="80" fill="#8B4513"/>
+        <rect x="510" y="110" width="40" height="25" fill="#654321"/>
+        <rect x="560" y="110" width="40" height="25" fill="#654321"/>
+        <rect x="610" y="110" width="40" height="25" fill="#654321"/>
+        <rect x="510" y="145" width="40" height="25" fill="#654321"/>
+        <rect x="560" y="145" width="40" height="25" fill="#654321"/>
+        <rect x="610" y="145" width="40" height="25" fill="#654321"/>
+        <!-- Mirror -->
+        <rect x="520" y="50" width="110" height="40" fill="#C0C0C0" stroke="#A9A9A9" stroke-width="2"/>
+        <!-- Text -->
+        <text x="400" y="550" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2C3E50" text-anchor="middle">Master Bedroom</text>
+      </svg>

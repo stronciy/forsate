@@ -1,0 +1,32 @@
+{
+  "title": "لوحة التحكم",
+  "welcome": "مرحباً {name}، إليك نظرة عامة على حسابك",
+  "loading": "جاري التحميل...",
+  "emailVerification": {
+    "verified": "تم تأكيد بريدك الإلكتروني!",
+    "verifiedDescription": "يمكنك الآن الوصول إلى جميع الميزات",
+    "notVerified": "تحقق من بريدك الإلكتروني",
+    "description": "يرجى تأكيد بريدك الإلكتروني للوصول إلى جميع الميزات",
+    "sendLink": "إرسال رابط التحقق"
+  },
+  "stats": {
+    "totalTickets": "إجمالي التذاكر",
+    "activeTickets": "التذاكر النشطة",
+    "winningTickets": "التذاكر الفائزة",
+    "totalSpent": "إجمالي الإنفاق"
+  },
+  "profile": {
+    "title": "معلومات الملف الشخصي",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "phone": "رقم الهاتف",
+    "memberSince": "تاريخ التسجيل",
+    "editProfile": "تعديل الملف الشخصي"
+  },
+  "quickActions": {
+    "title": "الإجراءات السريعة",
+    "browseCompetitions": "تصفح المسابقات",
+    "myTickets": "تذاكري",
+    "transactions": "المعاملات"
+  }
+}

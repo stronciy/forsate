@@ -1,0 +1,23 @@
+{
+  "title": "My Tickets",
+  "backToProfile": "← Back to Profile",
+  "all": "All",
+  "active": "Active",
+  "completed": "Completed",
+  "won": "Won",
+  "lost": "Lost",
+  "pending": "Pending",
+  "noTicketsFound": "No tickets found",
+  "noParticipation": "You haven't participated in any opportunities yet",
+  "browseOpportunities": "Browse Opportunities",
+  "organization": "Organization: ",
+  "ticketNumber": "Ticket Number",
+  "prizeValue": "Prize Value",
+  "ticketPrice": "Ticket Price",
+  "drawDate": "Draw Date",
+  "purchaseDate": "Purchase Date",
+  "viewDetails": "View Details",
+  "won": "Won",
+  "lost": "Lost",
+  "pending": "Pending"
+}

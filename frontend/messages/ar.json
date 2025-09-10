@@ -1,0 +1,635 @@
+{
+  "navigation": {
+    "home": "الرئيسية",
+    "competitions": "المسابقات",
+    "underDraw": "تحت السحب",
+    "winners": "الفائزون",
+    "howItWorks": "كيف يعمل",
+    "buyTickets": "شراء التذاكر",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "profile": "الملف الشخصي",
+    "logout": "تسجيل الخروج"
+  },
+  "hero": {
+    "currentLot": "القرعة الحالية",
+    "provider": "مقدم من بنك الاتحاد",
+    "nextDraw": "السحب القادم",
+    "title": "أحلامك في متناول يدك",
+    "subtitle": "انضم إلى آلاف الفائزين في منصة الحظ الأردنية الأكثر موثوقية. سحوبات شفافة، فائزون موثقون، وجوائز تغير الحياة في انتظارك.",
+    "buyTicket": "🎫 اشتر تذكرة أحلامك",
+    "watchLive": "شاهد السحب"
+  },
+  "trustIndicators": {
+    "licensed": "مرخص ومنظم",
+    "securePayments": "مدفوعات آمنة",
+    "verifiedWinners": "1,247+ فائز موثق"
+  },
+  "competitions": {
+    "title": "المسابقات الحالية",
+    "subtitle": "اختر جائزة أحلامك وابدأ رحلتك نحو الفوز",
+    "viewAll": "عرض جميع المسابقات",
+    "odds": "الاحتمالات",
+    "ticketsLeft": "تذكرة متبقية",
+    "ticket": "تذكرة",
+    "buyNow": "اشتر الآن",
+    "hot": "ساخن",
+    "new": "جديد",
+    "endingSoon": "ينتهي قريباً",
+    "types": {
+      "cars": "سيارات",
+      "real_estate": "عقارات",
+      "all": "جميع الأنواع"
+    }
+  },
+  "underDraw": {
+    "title": "تحت السحب",
+    "subtitle": "المسابقات في انتظار السحب والبث المباشر",
+    "description": "المسابقات في انتظار السحب والبث المباشر",
+    "live": "مباشر",
+    "liveBadge": "مباشر",
+    "pending": "في انتظار السحب",
+    "noCompetitions": "لا توجد مسابقات تحت السحب في الوقت الحالي",
+    "noCompetitionsDescription": "تحقق لاحقاً للحصول على السحوبات القادمة والبث المباشر",
+    "loadMore": "تحميل المزيد",
+    "loading": "جاري التحميل...",
+    "error": "فشل في تحميل المسابقات. يرجى المحاولة مرة أخرى.",
+    "retry": "حاول مرة أخرى",
+    "previous": "السابق",
+    "next": "التالي",
+    "pageInfo": "الصفحة {current} من {total}"
+  },
+  "LiveStream": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ في تحميل البث",
+    "notAvailable": "رابط البث غير متوفر"
+  },
+  "UnderDraw": {
+    "title": "تحت السحب",
+    "description": "المسابقات في انتظار السحب والبث المباشر",
+    "retry": "حاول مرة أخرى",
+    "noCompetitions": "لا توجد مسابقات تحت السحب في الوقت الحالي"
+  },
+
+  "trust": {
+    "title": "لماذا تثق في مركز الحظ الأردني؟",
+    "subtitle": "أمانك وثقتك هما أولويتنا القصوى",
+    "licensedTitle": "مرخص ومنظم",
+    "licensedDesc": "مرخص بالكامل من هيئة الألعاب الأردنية",
+    "secureTitle": "مدفوعات آمنة",
+    "secureDesc": "تشفير SSL 256 بت لجميع المعاملات",
+    "verifiedTitle": "فائزون موثقون",
+    "verifiedDesc": "1,247+ فائز موثق مع جوائز موثقة",
+    "supportTitle": "دعم 24/7",
+    "supportDesc": "دعم العملاء على مدار الساعة"
+  },
+  "footer": {
+    "description": "أحلامك في متناول يدك. مرخص وآمن وموثوق من قبل آلاف الفائزين في جميع أنحاء الأردن.",
+    "quickLinks": "روابط سريعة",
+    "support": "الدعم",
+    "legal": "قانوني",
+    "helpCenter": "مركز المساعدة",
+    "contactUs": "اتصل بنا",
+    "liveChat": "دردشة مباشرة",
+    "faq": "الأسئلة الشائعة",
+    "responsibleGaming": "اللعب المسؤول",
+    "termsOfService": "شروط الخدمة",
+    "privacyPolicy": "سياسة الخصوصية",
+    "cookiePolicy": "سياسة ملفات تعريف الارتباط",
+    "licensing": "الترخيص",
+    "compliance": "الامتثال",
+      "copyright": "© 2025 مركز الحظ الأردني. جميع الحقوق محفوظة. مرخص ومنظم من قبل سلطة وزارة التجارة والمالية الأردنية."
+    },
+  "complete-profile": {
+    "title": "إكمال الملف الشخصي",
+    "subtitle": "يرجى إكمال المعلومات المطلوبة للوصول إلى جميع ميزات المنصة",
+    "loading": "جاري التحميل...",
+    "notAuthorized": "غير مصرح لك بالوصول",
+    "profileError": "حدث خطأ أثناء إكمال الملف الشخصي",
+    "connectionError": "حدث خطأ في الاتصال",
+    "successMessage": "✅ تم إكمال الملف الشخصي بنجاح! جاري التوجيه...",
+    "firstName": "الاسم الأول",
+    "firstNamePlaceholder": "أحمد",
+    "lastName": "اسم العائلة",
+    "lastNamePlaceholder": "محمد",
+    "phone": "رقم الهاتف",
+    "dateOfBirth": "تاريخ الميلاد",
+    "gender": "الجنس",
+    "selectGender": "اختر الجنس",
+    "male": "ذكر",
+    "female": "أنثى",
+    "other": "آخر",
+    "saving": "جاري الحفظ...",
+    "completeProfile": "إكمال الملف الشخصي",
+    "signOut": "تسجيل الخروج"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "settings": "الإعدادات",
+    "personalInformation": "المعلومات الشخصية",
+    "edit": "تعديل",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "email": "البريد الإلكتروني",
+    "emailCannotChange": "لا يمكن تغيير البريد الإلكتروني",
+    "phone": "رقم الهاتف",
+    "dateOfBirth": "تاريخ الميلاد",
+    "gender": "الجنس",
+    "selectGender": "اختر الجنس",
+    "male": "ذكر",
+    "female": "أنثى",
+    "other": "آخر",
+    "saving": "جاري الحفظ...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "accountStatus": "حالة الحساب",
+    "verified": "مؤكد",
+    "notVerified": "غير مؤكد",
+    "memberSince": "تاريخ التسجيل"
+  },
+  "profile-settings": {
+    "backToProfile": "العودة إلى الملف الشخصي",
+    "accountSettings": "إعدادات الحساب",
+    "security": "الأمان",
+    "phone": "الهاتف",
+    "dangerZone": "منطقة الخطر",
+    "securitySettings": "إعدادات الأمان",
+    "password": "كلمة المرور",
+    "changePassword": "تغيير كلمة المرور الخاصة بك",
+    "change": "تغيير",
+    "phoneSettings": "إعدادات الهاتف",
+    "phoneNumber": "رقم الهاتف",
+    "noPhoneAdded": "لم يتم إضافة رقم هاتف",
+    "verified": "مؤكد",
+    "notVerified": "غير مؤكد",
+    "verify": "تأكيد",
+    "deleteAccount": "حذف الحساب",
+    "deleteAccountDescription": "حذف حسابك نهائياً. هذا الإجراء لا يمكن التراجع عنه.",
+    "delete": "حذف"
+  },
+  "opportunities": {
+    "title": "جميع الفرص المتاحة",
+    "subtitle": "الفرص المتاحة",
+    "description": "فرصة متاحة للمشاركة - اكتشف جميع الفرص المتاحة واختر فرصتك للفوز بجوائز مذهلة",
+    "clearAllFilters": "مسح جميع الفلاتر",
+    "tryAgain": "إعادة المحاولة",
+    "noOpportunities": "لا توجد فرص تطابق معايير البحث",
+    "previous": "السابق",
+    "next": "التالي"
+  },
+  "checkout": {
+    "title": "إتمام الطلب",
+    "orderSummary": "ملخص الطلب",
+    "quantity": "الكمية:",
+    "total": "المجموع:",
+    "paymentInformation": "معلومات الدفع",
+    "buyerInformation": "معلومات المشتري",
+    "name": "الاسم:",
+    "email": "البريد الإلكتروني:",
+    "phone": "الهاتف:",
+    "paymentMethod": "طريقة الدفع",
+    "developmentMode": "وضع التطوير - شراء مباشر",
+    "developmentModeDescription": "سيتم إنشاء التذاكر مباشرة بدون معالجة دفع",
+    "termsAndConditions": "بالمتابعة، أنت توافق على شروط وأحكام الخدمة وسياسة الخصوصية.",
+    "processing": "جاري المعالجة...",
+    "buyTickets": "شراء التذاكر",
+    "continueShopping": "متابعة التسوق"
+  },
+  "register": {
+    "title": "فرصتي",
+    "subtitle": "إنشاء حساب جديد",
+    "or": "أو",
+    "signInToAccount": "تسجيل الدخول إلى حسابك",
+    "backToHomepage": "← العودة إلى الصفحة الرئيسية"
+  },
+  "login": {
+    "title": "فرصتي",
+    "subtitle": "تسجيل الدخول",
+    "or": "أو",
+    "createAccount": "إنشاء حساب جديد",
+    "messages": {
+      "emailVerified": {
+        "title": "✅ تم تأكيد البريد الإلكتروني بنجاح!",
+        "description": "تم تفعيل حسابك بنجاح. يمكنك الآن تسجيل الدخول."
+      },
+      "cartWaiting": {
+        "title": "سلة التسوق في انتظارك",
+        "description": "يجب تسجيل الدخول لإتمام شراء التذاكر المحددة",
+        "tickets": "عدد التذاكر:",
+        "total": "المجموع:",
+        "redirectMessage": "سيتم توجيهك لإتمام الشراء بعد تسجيل الدخول"
+      },
+      "loginRequired": {
+        "title": "تسجيل الدخول مطلوب للشراء",
+        "description": "يجب إنشاء حساب أو تسجيل الدخول لإتمام عملية شراء التذاكر"
+      }
+    },
+    "backToHomepage": "← العودة إلى الصفحة الرئيسية"
+  },
+  "orgLogin": {
+    "title": "دخول المنظمات",
+    "subtitle": "قم بتسجيل الدخول إلى لوحة تحكم منظمتك",
+    "languageSwitcher": "English",
+    "form": {
+      "email": {
+        "label": "البريد الإلكتروني",
+        "placeholder": "البريد الإلكتروني للمنظمة"
+      },
+      "password": {
+        "label": "كلمة المرور"
+      },
+      "submitButton": {
+        "loading": "جاري تسجيل الدخول...",
+        "default": "تسجيل الدخول"
+      },
+      "forgotPassword": "نسيت كلمة المرور؟"
+    },
+    "messages": {
+      "registrationSuccess": {
+        "title": "تم التسجيل بنجاح!",
+        "description": "تم إرسال طلب التسجيل للمراجعة. سيتم إشعارك عند الموافقة على حسابك وتفعيله."
+      },
+      "passwordResetSuccess": {
+        "title": "تم تغيير كلمة المرور بنجاح!",
+        "description": "تم تغيير كلمة المرور بنجاح. يمكنك الآن تسجيل الدخول بكلمة المرور الجديدة."
+      }
+    },
+    "links": {
+      "register": "ليس لديك حساب؟ سجل منظمتك الآن",
+      "backToMain": "← العودة إلى الموقع الرئيسي"
+    }
+  },
+  "history": {
+    "metadata": {
+      "title": "تاريخ السحوبات - فرصتي",
+      "description": "اكتشف تاريخ السحوبات المكتملة والفائزين في منصة فرصتي للسحوبات"
+    },
+    "header": {
+      "title": "تاريخ السحوبات",
+      "subtitle": "التاريخ",
+      "description": "استعرض جميع السحوبات المكتملة والفائزين الذين حققوا أحلامهم معنا"
+    },
+    "completedOpportunities": {
+      "title": "الفرص المكتملة",
+      "loadMore": "تحميل المزيد"
+    },
+    "newsletter": {
+      "title": "لا تفوت الفرص القادمة",
+      "description": "اشترك في نشرتنا الإخبارية لتكون أول من يعلم بالسحوبات الجديدة",
+      "emailPlaceholder": "أدخل بريدك الإلكتروني",
+      "subscribe": "اشتراك"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "فرصتك للفوز بأحلامك",
+      "subtitle": "نحن نغير طريقة عمل التسويق. في FORSATE.com، أحلامكم هي مهمتنا",
+      "discoverOpportunities": "اكتشف الفرص",
+      "organizationLogin": "دخول المنظمات"
+    },
+    "stats": {
+      "prizesInJod": "دينار أردني في الجوائز",
+      "happyWinners": "فائز سعيد",
+      "customerSupport": "دعم العملاء"
+    },
+    "features": {
+      "title": "لماذا تختارنا؟",
+      "subtitle": "نحول أحلامكم إلى حقيقة بشفافية وأمان لا مثيل لهما",
+      "safeSecure": {
+        "title": "آمن وموثوق",
+        "description": "جميع المعاملات محمية بأحدث تقنيات الأمان"
+      },
+      "amazingPrizes": {
+        "title": "جوائز مذهلة",
+        "description": "جوائز قيمة تشمل السيارات والعقارات والنقد"
+      },
+      "fullTransparency": {
+        "title": "شفافية كاملة",
+        "description": "جميع السحوبات مباشرة ومسجلة للجمهور"
+      }
+    }
+  },
+  "header": {
+    "logo": "فرصتي",
+    "navigation": {
+      "home": "الرئيسية",
+      "opportunities": "الفرص",
+      "underDraw": "تحت السحب",
+      "winners": "الفائزون",
+      "history": "التاريخ",
+      "howItWorks": "كيف يعمل"
+    },
+    "language": {
+      "switchTo": "English"
+    },
+    "auth": {
+      "signIn": "تسجيل الدخول",
+      "signUp": "إنشاء حساب",
+      "signOut": "تسجيل الخروج"
+    },
+    "userMenu": {
+      "dashboard": "لوحة التحكم",
+      "profile": "الملف الشخصي",
+      "myTickets": "تذاكري",
+      "transactions": "المعاملات"
+    }
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "welcome": "مرحباً {name}، إليك نظرة عامة على حسابك",
+    "loading": "جاري التحميل...",
+    "emailVerification": {
+      "verified": "تم تأكيد بريدك الإلكتروني!",
+      "verifiedDescription": "يمكنك الآن الوصول إلى جميع الميزات",
+      "notVerified": "تحقق من بريدك الإلكتروني",
+      "description": "يرجى تأكيد بريدك الإلكتروني للوصول إلى جميع الميزات",
+      "sendLink": "إرسال رابط التحقق"
+    },
+    "stats": {
+      "totalTickets": "إجمالي التذاكر",
+      "activeTickets": "التذاكر النشطة",
+      "winningTickets": "التذاكر الفائزة",
+      "totalSpent": "إجمالي الإنفاق"
+    },
+    "profile": {
+      "title": "معلومات الملف الشخصي",
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "phone": "رقم الهاتف",
+      "memberSince": "تاريخ التسجيل",
+      "editProfile": "تعديل الملف الشخصي"
+    },
+    "profile-settings": {
+      "backToProfile": "العودة إلى الملف الشخصي",
+      "accountSettings": "إعدادات الحساب",
+      "security": "الأمان",
+      "phone": "الهاتف",
+      "dangerZone": "منطقة الخطر",
+      "securitySettings": "إعدادات الأمان",
+      "password": "كلمة المرور",
+      "changePassword": "تغيير كلمة المرور الخاصة بك",
+      "change": "تغيير",
+      "phoneSettings": "إعدادات الهاتف",
+      "phoneNumber": "رقم الهاتف",
+      "noPhoneAdded": "لم يتم إضافة رقم هاتف",
+      "verified": "مؤكد",
+      "notVerified": "غير مؤكد",
+      "verify": "تأكيد",
+      "deleteAccount": "حذف الحساب",
+      "deleteAccountDescription": "حذف حسابك نهائياً. هذا الإجراء لا يمكن التراجع عنه.",
+      "delete": "حذف"
+    },
+    "profile-tickets": {
+      "myTickets": "تذاكري",
+      "backToProfile": "العودة إلى الملف الشخصي",
+      "ticketNumber": "رقم التذكرة",
+      "competition": "المسابقة",
+      "purchaseDate": "تاريخ الشراء",
+      "status": "الحالة",
+      "actions": "الإجراءات",
+      "viewDetails": "عرض التفاصيل",
+      "won": "فائز",
+      "lost": "خاسر",
+      "pending": "في الانتظار"
+    },
+    "quickActions": {
+      "title": "الإجراءات السريعة",
+      "browseCompetitions": "تصفح المسابقات",
+      "myTickets": "تذاكري",
+      "transactions": "المعاملات"
+    }
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "phone": "رقم الهاتف",
+    "dateOfBirth": "تاريخ الميلاد",
+    "nationalId": "الرقم الوطني",
+    "city": "المدينة",
+    "address": "العنوان",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "dontHaveAccount": "ليس لديك حساب؟",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟",
+    "signIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "loading": "جاري التحميل...",
+    "welcome": "مرحباً بعودتك!",
+    "createAccount": "إنشاء حسابك"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "confirm": "تأكيد",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "close": "إغلاق"
+  },
+  "cities": {
+    "Amman": "عمان",
+    "Irbid": "إربد",
+    "Zarqa": "الزرقاء",
+    "Aqaba": "العقبة",
+    "Salt": "السلط",
+    "Madaba": "مادبا",
+    "Karak": "الكرك",
+    "Tafilah": "الطفيلة",
+    "Mafraq": "المفرق",
+    "Jerash": "جرش",
+    "Ajloun": "عجلون",
+    "Maan": "معان"
+  },
+  "org": {
+    "login": {
+      "title": "تسجيل دخول المؤسسة",
+      "subtitle": "سجل دخولك إلى لوحة تحكم مؤسستك",
+      "email": "عنوان البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "loginButton": "تسجيل الدخول",
+      "loggingIn": "جاري تسجيل الدخول...",
+      "demoAccounts": "حسابات تجريبية:",
+      "passwordDemo": "كلمة المرور: password123",
+      "dreamBank": "بنك الأحلام الأردني",
+      "techCorp": "شركة التكنولوجيا المتقدمة",
+      "manager": "مدير",
+      "admin": "مشرف",
+      "supervisor": "مشرف عام",
+      "errors": {
+        "invalidCredentials": "بيانات تسجيل الدخول غير صحيحة",
+        "serverError": "خطأ في الخادم",
+        "connectionError": "خطأ في الاتصال بالخادم",
+        "loginFailed": "فشل تسجيل الدخول",
+        "emailRequired": "يرجى إدخال البريد الإلكتروني وكلمة المرور"
+      }
+    },
+    "dashboard": {
+      "loading": "جاري التحميل...",
+      "welcome": "مرحباً، {name}!",
+      "welcomeMessage": "مرحباً بك في لوحة تحكم {organization}. من هنا يمكنك إدارة المسابقات والجوائز.",
+      "logout": "تسجيل الخروج",
+      "role": {
+        "admin": "مشرف",
+        "manager": "مدير"
+      },
+      "stats": {
+        "activeCompetitions": "المسابقات النشطة",
+        "ticketsSold": "التذاكر المباعة",
+        "totalRevenue": "إجمالي الإيرادات",
+        "participants": "المشاركون"
+      },
+      "quickActions": {
+        "title": "إجراءات سريعة",
+        "createCompetition": {
+          "title": "إنشاء مسابقة جديدة",
+          "description": "أضف مسابقة جديدة لمؤسستك"
+        },
+        "viewReports": {
+          "title": "عرض التقارير",
+          "description": "تقارير أداء مفصلة"
+        },
+        "organizationSettings": {
+          "title": "إعدادات المؤسسة",
+          "description": "تحديث بيانات المؤسسة"
+        }
+      },
+      "recentActivity": {
+        "title": "النشاط الأخير",
+        "competitionCreated": "تم إنشاء مسابقة جديدة",
+        "ticketsSold": "تم بيع {count} تذكرة جديدة",
+        "timeAgo": {
+          "hours": "منذ {count} ساعات"
+        }
+      }
+    }
+  },
+  "winners": {
+    "title": "الفائزون الأخيرون",
+    "subtitle": "أشخاص حقيقيون، جوائز حقيقية، أحلام تحققت",
+    "pageTitle": "جميع الفائزين - فرصتي",
+    "pageDescription": "تعرف على الفائزين المعتمدين الذين حققوا أحلامهم من خلال منصة فرصتي",
+    "statisticsTitle": "إحصائيات الفائزين",
+    "totalWinners": "إجمالي الفائزين",
+    "totalPrizes": "إجمالي قيمة الجوائز",
+    "carWinners": "فائزو السيارات",
+    "propertyWinners": "فائزو العقارات",
+    "winnerQuote": "الأحلام تتحقق مع فرصتي!",
+    "wonTimeAgo": "فاز {time}",
+    "viewAllWinners": "عرض جميع الفائزين",
+    "noWinners": "لا يوجد فائزون بعد. كن أول من يفوز!",
+    "today": "اليوم",
+    "yesterday": "أمس",
+    "daysAgo": "منذ {days} أيام",
+    "weeksAgo": "منذ {weeks} أسابيع",
+    "monthsAgo": "منذ {months} أشهر"
+  },
+  "activity": {
+    "title": "النشاط المباشر",
+    "subtitle": "شاهد ما يحدث الآن على منصتنا",
+    "recentActivity": "النشاط الأخير",
+    "live": "مباشر",
+    "justNow": "الآن",
+    "minutesAgo": "منذ {minutes} دقيقة",
+    "hoursAgo": "منذ {hours} ساعة",
+    "daysAgo": "منذ {days} يوم",
+    "wonPrize": "فاز بـ {prize}",
+    "purchasedTickets": "اشترى {count} تذاكر لـ {opportunity}",
+    "prizeWon": "الجائزة المربوحة",
+    "currency": "دينار",
+    "noActivity": "لا يوجد نشاط حديث"
+  },
+
+  "HowItWorks": {
+    "title": "كيف يعمل - فرصتي",
+    "description": "تعلم كيفية المشاركة في منصة الحظ الأردنية الأكثر موثوقية. خطوات بسيطة للفوز بجوائز تغير الحياة.",
+    "hero": {
+      "title": "كيف يعمل",
+      "subtitle": "خطوات بسيطة لبدء رحلتك نحو الفوز بجوائز مذهلة",
+      "cta": "ابدأ اللعب الآن"
+    },
+    "steps": {
+      "title": "4 خطوات بسيطة للفوز",
+      "subtitle": "البدء سهل ويستغرق بضع دقائق فقط",
+      "register": {
+        "title": "إنشاء حساب",
+        "description": "سجل بإيميلك وتحقق من هويتك للبدء"
+      },
+      "choose": {
+        "title": "اختر المسابقة",
+        "description": "تصفح مسابقاتنا النشطة واختر جائزتك المفضلة"
+      },
+      "purchase": {
+        "title": "اشتر التذاكر",
+        "description": "اشتر تذاكرك بأمان باستخدام طرق الدفع الموثوقة"
+      },
+      "win": {
+        "title": "اربح واستلم",
+        "description": "شاهد السحب واستلم جائزتك إذا كنت الفائز المحظوظ"
+      }
+    },
+    "features": {
+      "title": "لماذا تختار فرصتي؟",
+      "subtitle": "نحن ملتزمون بتوفير تجربة حظ آمنة وشفافة ومثيرة",
+      "licensed": {
+        "title": "مرخص ومنظم",
+        "description": "مرخص بالكامل من السلطات الأردنية ومنظم لحمايتك"
+      },
+      "secure": {
+        "title": "مدفوعات آمنة",
+        "description": "أمان على مستوى البنوك مع معاملات مشفرة وبوابات دفع موثوقة"
+      },
+      "transparent": {
+        "title": "سحوبات شفافة",
+        "description": "جميع السحوبات تتم مباشرة مع تحقق مستقل ومسجلة للشفافية"
+      },
+      "support": {
+        "title": "دعم 24/7",
+        "description": "فريق دعم العملاء متاح على مدار الساعة لمساعدتك"
+      }
+    },
+    "faq": {
+      "title": "الأسئلة الشائعة",
+      "subtitle": "اعثر على إجابات للأسئلة الشائعة حول منصة الحظ",
+      "questions": {
+        "q1": {
+          "question": "كيف أعرف أن السحوبات عادلة؟",
+          "answer": "جميع سحوباتنا تتم مباشرة مع تحقق مستقل. نستخدم مولدات أرقام عشوائية معتمدة وجميع السحوبات مسجلة ومراجعة من منظمات طرف ثالث."
+        },
+        "q2": {
+          "question": "ما طرق الدفع التي تقبلونها؟",
+          "answer": "نقبل جميع بطاقات الائتمان الرئيسية والتحويلات البنكية وطرق الدفع الرقمية الشائعة. جميع المعاملات مؤمنة بتشفير على مستوى البنوك."
+        },
+        "q3": {
+          "question": "كيف أستلم جائزتي إذا فزت؟",
+          "answer": "يتم إشعار الفائزين فوراً عبر الإيميل والرسائل النصية. يمكن استلام الجوائز من خلال منصتنا الآمنة أو في مكاتبنا. نوفر دعماً كاملاً خلال عملية الاستلام."
+        },
+        "q4": {
+          "question": "هل هناك حد عمري للمشاركة؟",
+          "answer": "نعم، يجب أن تكون 18 سنة أو أكثر للمشاركة في مسابقات الحظ. التحقق من العمر مطلوب أثناء عملية التسجيل."
+        },
+        "q5": {
+          "question": "هل يمكنني اللعب من خارج الأردن؟",
+          "answer": "حالياً، الحظ متاح فقط لسكان الأردن الذين لديهم هوية أردنية صالحة. هذا وفقاً للوائح المحلية."
+        }
+      }
+    },
+    "cta": {
+      "title": "مستعد لبدء الفوز؟",
+      "subtitle": "انضم إلى آلاف اللاعبين الراضين وابدأ رحلتك للفوز بجوائز مذهلة اليوم",
+      "register": "إنشاء حساب",
+      "browse": "تصفح المسابقات"
+    }
+  }
+}

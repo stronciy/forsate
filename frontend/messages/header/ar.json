@@ -1,0 +1,25 @@
+{
+  "logo": "فرصتي",
+  "navigation": {
+    "home": "الرئيسية",
+    "opportunities": "الفرص",
+    "underDraw": "تحت السحب",
+    "winners": "الفائزون",
+    "history": "التاريخ",
+    "howItWorks": "كيف يعمل"
+  },
+  "language": {
+    "switchTo": "English"
+  },
+  "auth": {
+    "signIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "signOut": "تسجيل الخروج"
+  },
+  "userMenu": {
+    "dashboard": "لوحة التحكم",
+    "profile": "الملف الشخصي",
+    "myTickets": "تذاكري",
+    "transactions": "المعاملات"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Forsate",
+  "subtitle": "Sign In",
+  "or": "Or",
+  "createAccount": "create a new account",
+  "messages": {
+    "emailVerified": {
+      "title": "✅ Email Verified Successfully!",
+      "description": "Your account has been activated successfully. You can now log in."
+    },
+    "cartWaiting": {
+      "title": "Your Cart is Waiting",
+      "description": "Please sign in to complete your ticket purchase",
+      "tickets": "Tickets:",
+      "total": "Total:",
+      "redirectMessage": "You'll be redirected to checkout after signing in"
+    },
+    "loginRequired": {
+      "title": "Login Required for Purchase",
+      "description": "You need to create an account or sign in to purchase tickets"
+    }
+  },
+  "backToHomepage": "← Back to homepage"
+}

@@ -1,0 +1,21 @@
+{
+  "validation_error": "Ошибка валидации",
+  "email_required": "Email обязателен",
+  "password_required": "Пароль обязателен",
+  "first_name_required": "Имя обязательно",
+  "last_name_required": "Фамилия обязательна",
+  "invalid_email": "Неверный формат email",
+  "password_too_short": "Пароль должен содержать минимум 8 символов",
+  "email_already_registered": "Этот email уже зарегистрирован",
+  "server_error": "Ошибка сервера",
+  "email_password_required": "Email и пароль обязательны",
+  "invalid_credentials": "Неверный email или пароль",
+  "account_inactive": "Аккаунт неактивен",
+  "verification_token_required": "Токен подтверждения обязателен",
+  "invalid_verification_token": "Неверный или истекший токен подтверждения",
+  "verification_token_expired": "Токен подтверждения истек",
+  "email_already_verified": "Email уже подтвержден",
+  "user_not_found": "Пользователь не найден",
+  "token_password_required": "Токен и новый пароль обязательны",
+  "invalid_reset_token": "Неверный или истекший токен сброса"
+}

@@ -1,0 +1,637 @@
+{
+  "navigation": {
+    "home": "Home",
+    "competitions": "Competitions",
+    "underDraw": "Under Draw",
+    "winners": "Winners",
+    "howItWorks": "How It Works",
+    "buyTickets": "Buy Tickets",
+    "login": "Login",
+    "register": "Register",
+    "profile": "Profile",
+    "logout": "Logout",
+    "orgLogin": "Organization Login",
+    "backToMain": "← Back to Main Site"
+  },
+  "hero": {
+    "currentLot": "Current Lot",
+    "provider": "Provider Bank Al-Etihat",
+    "nextDraw": "Next Draw",
+    "title": "Your Dreams Within Reach",
+    "subtitle": "Join thousands of winners in Jordan's most trusted chance platform. Transparent draws, verified winners, and life-changing prizes await.",
+    "buyTicket": "🎫 Buy Your Dream Ticket",
+    "watchLive": "Watch Draw"
+  },
+  "trustIndicators": {
+    "licensed": "Licensed & Regulated",
+    "securePayments": "Secure Payments",
+    "verifiedWinners": "1,247+ Winners Verified"
+  },
+  "competitions": {
+    "title": "Current Competitions",
+    "subtitle": "Choose your dream prize and start your journey to winning",
+    "viewAll": "View All Competitions",
+    "odds": "Odds",
+    "ticketsLeft": "tickets left",
+    "ticket": "ticket",
+    "buyNow": "Buy Now",
+    "hot": "Hot",
+    "new": "New",
+    "endingSoon": "Ending Soon",
+    "types": {
+      "cars": "Cars",
+      "real_estate": "Real Estate",
+      "all": "All Types"
+    }
+  },
+  "underDraw": {
+    "title": "Under Draw",
+    "subtitle": "Competitions awaiting draw and live broadcasts",
+    "description": "Competitions awaiting draw and live broadcasts",
+    "live": "Live",
+    "liveBadge": "Live",
+    "pending": "Pending Draw",
+    "noCompetitions": "No competitions under draw at the moment",
+    "noCompetitionsDescription": "Check back later for upcoming draws and live broadcasts",
+    "loadMore": "Load More",
+    "loading": "Loading...",
+    "error": "Failed to load competitions. Please try again.",
+    "retry": "Try Again",
+    "previous": "Previous",
+    "next": "Next",
+    "pageInfo": "Page {current} of {total}"
+  },
+  "LiveStream": {
+    "loading": "Loading...",
+    "error": "Failed to load live stream",
+    "notAvailable": "Stream link not available"
+  },
+  "UnderDraw": {
+    "title": "Under Draw",
+    "description": "Competitions awaiting draw and live broadcasts",
+    "retry": "Try Again",
+    "noCompetitions": "No competitions under draw at the moment"
+  },
+
+  "trust": {
+    "title": "Why Trust Jordan Chance Hub?",
+    "subtitle": "Your security and trust are our top priorities",
+    "licensedTitle": "Licensed & Regulated",
+    "licensedDesc": "Fully licensed by Jordan Gaming Authority",
+    "secureTitle": "Secure Payments",
+    "secureDesc": "256-bit SSL encryption for all transactions",
+    "verifiedTitle": "Verified Winners",
+    "verifiedDesc": "1,247+ verified winners with documented prizes",
+    "supportTitle": "24/7 Support",
+    "supportDesc": "Round-the-clock customer support"
+  },
+  "footer": {
+    "description": "Your dreams within reach. Licensed, secure, and trusted by thousands of winners across Jordan.",
+    "quickLinks": "Quick Links",
+    "support": "Support",
+    "legal": "Legal",
+    "helpCenter": "Help Center",
+    "contactUs": "Contact Us",
+    "liveChat": "Live Chat",
+    "faq": "FAQ",
+    "responsibleGaming": "Responsible Gaming",
+    "termsOfService": "Terms of Service",
+    "privacyPolicy": "Privacy Policy",
+    "cookiePolicy": "Cookie Policy",
+    "licensing": "Licensing",
+    "compliance": "Compliance",
+      "copyright": "© 2025 Jordan Chance Hub. All Rights Reserved. Licensed and regulated by the Jordan Trading and Finance Ministry Authority."
+    },
+  "complete-profile": {
+     "title": "Complete Your Profile",
+     "subtitle": "Please complete the required information to access all platform features",
+     "loading": "Loading...",
+     "notAuthorized": "Not authorized",
+     "profileError": "Error completing profile",
+     "connectionError": "Connection error",
+     "successMessage": "✅ Profile completed successfully! Redirecting...",
+     "firstName": "First Name",
+     "firstNamePlaceholder": "Ahmed",
+     "lastName": "Last Name",
+     "lastNamePlaceholder": "Mohammed",
+     "phone": "Phone Number",
+     "dateOfBirth": "Date of Birth",
+     "gender": "Gender",
+     "selectGender": "Select Gender",
+     "male": "Male",
+     "female": "Female",
+     "other": "Other",
+     "saving": "Saving...",
+     "completeProfile": "Complete Profile",
+     "signOut": "Sign Out"
+   },
+   "profile": {
+     "title": "Profile",
+     "settings": "Settings",
+     "personalInformation": "Personal Information",
+     "edit": "Edit",
+     "firstName": "First Name",
+     "lastName": "Last Name",
+     "email": "Email Address",
+     "emailCannotChange": "Email cannot be changed",
+     "phone": "Phone Number",
+     "dateOfBirth": "Date of Birth",
+     "gender": "Gender",
+     "selectGender": "Select Gender",
+     "male": "Male",
+     "female": "Female",
+     "other": "Other",
+     "saving": "Saving...",
+     "save": "Save",
+     "cancel": "Cancel",
+     "accountStatus": "Account Status",
+     "verified": "Verified",
+     "notVerified": "Not Verified",
+     "memberSince": "Member Since"
+   },
+   "profile-settings": {
+     "backToProfile": "Back to Profile",
+     "accountSettings": "Account Settings",
+     "security": "Security",
+     "phone": "Phone",
+     "dangerZone": "Danger Zone",
+     "securitySettings": "Security Settings",
+     "password": "Password",
+     "changePassword": "Change your password",
+     "change": "Change",
+     "phoneSettings": "Phone Settings",
+     "phoneNumber": "Phone Number",
+     "noPhoneAdded": "No phone number added",
+     "verified": "Verified",
+     "notVerified": "Not Verified",
+     "verify": "Verify",
+     "deleteAccount": "Delete Account",
+     "deleteAccountDescription": "Permanently delete your account. This action cannot be undone.",
+     "delete": "Delete"
+   },
+   "opportunities": {
+     "title": "All Available Opportunities",
+     "subtitle": "Available Opportunities",
+     "description": "opportunities available to join - Discover all available opportunities and choose your chance to win amazing prizes",
+     "clearAllFilters": "Clear All Filters",
+     "tryAgain": "Try Again",
+     "noOpportunities": "No opportunities match your search criteria",
+     "previous": "Previous",
+     "next": "Next"
+   },
+   "checkout": {
+    "title": "Checkout",
+    "orderSummary": "Order Summary",
+    "quantity": "Quantity:",
+    "total": "Total:",
+    "paymentInformation": "Payment Information",
+    "buyerInformation": "Buyer Information",
+    "name": "Name:",
+    "email": "Email:",
+    "phone": "Phone:",
+    "paymentMethod": "Payment Method",
+    "developmentMode": "Development Mode - Direct Purchase",
+    "developmentModeDescription": "Tickets will be created directly without payment processing",
+    "termsAndConditions": "By proceeding, you agree to our Terms of Service and Privacy Policy.",
+    "processing": "Processing...",
+    "buyTickets": "Buy Tickets",
+    "continueShopping": "Continue Shopping"
+  },
+  "register": {
+    "title": "Forsate",
+    "subtitle": "Create Account",
+    "or": "Or",
+    "signInToAccount": "sign in to your account",
+    "backToHomepage": "← Back to homepage"
+  },
+  "login": {
+    "title": "Forsate",
+    "subtitle": "Sign In",
+    "or": "Or",
+    "createAccount": "create a new account",
+    "messages": {
+      "emailVerified": {
+        "title": "✅ Email Verified Successfully!",
+        "description": "Your account has been activated successfully. You can now log in."
+      },
+      "cartWaiting": {
+        "title": "Your Cart is Waiting",
+        "description": "Please sign in to complete your ticket purchase",
+        "tickets": "Tickets:",
+        "total": "Total:",
+        "redirectMessage": "You'll be redirected to checkout after signing in"
+      },
+      "loginRequired": {
+        "title": "Login Required for Purchase",
+        "description": "You need to create an account or sign in to purchase tickets"
+      }
+    },
+    "backToHomepage": "← Back to homepage"
+  },
+  "orgLogin": {
+    "title": "Organization Login",
+    "subtitle": "Sign in to your organization control panel",
+    "languageSwitcher": "العربية",
+    "form": {
+      "email": {
+        "label": "Email Address",
+        "placeholder": "organization@example.com"
+      },
+      "password": {
+        "label": "Password"
+      },
+      "submitButton": {
+        "loading": "Signing in...",
+        "default": "Sign In"
+      },
+      "forgotPassword": "Forgot your password?"
+    },
+    "messages": {
+      "registrationSuccess": {
+        "title": "Registration Successful!",
+        "description": "Your registration request has been submitted for review. You will be notified when your account is approved and activated."
+      },
+      "passwordResetSuccess": {
+        "title": "Password Reset Successful!",
+        "description": "Your password has been successfully reset. You can now login with your new password."
+      }
+    },
+    "links": {
+      "register": "Don't have an account? Register your organization",
+      "backToMain": "← Back to Main Site"
+    }
+  },
+  "history": {
+    "metadata": {
+      "title": "Opportunity History - Forsate",
+      "description": "Discover the history of completed draws and winners on Forsate opportunity platform"
+    },
+    "header": {
+      "title": "Opportunity History",
+      "subtitle": "History",
+      "description": "Browse all completed draws and winners who achieved their dreams with us"
+    },
+    "completedOpportunities": {
+      "title": "Completed Opportunities",
+      "loadMore": "Load More"
+    },
+    "newsletter": {
+      "title": "Don't Miss Future Opportunities",
+      "description": "Subscribe to our newsletter to be the first to know about new draws",
+      "emailPlaceholder": "Enter your email",
+      "subscribe": "Subscribe"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Your Chance to Win Your Dreams",
+      "subtitle": "We're changing the way marketing works. At FORSATE.com, your dreams are our mission",
+      "discoverOpportunities": "Discover Opportunities",
+      "organizationLogin": "Organization Login"
+    },
+    "stats": {
+      "prizesInJod": "JOD in Prizes",
+      "happyWinners": "Happy Winners",
+      "customerSupport": "Customer Support"
+    },
+    "features": {
+      "title": "Why Choose Us?",
+      "subtitle": "We turn your dreams into reality with unmatched transparency and security",
+      "safeSecure": {
+        "title": "Safe & Secure",
+        "description": "All transactions are protected with the latest security technology"
+      },
+      "amazingPrizes": {
+        "title": "Amazing Prizes",
+        "description": "Valuable prizes including cars, real estate, and cash"
+      },
+      "fullTransparency": {
+        "title": "Full Transparency",
+        "description": "All draws are live and recorded for public viewing"
+      }
+    }
+  },
+  "header": {
+    "logo": "Forsate",
+    "navigation": {
+      "home": "Home",
+      "opportunities": "Opportunities",
+      "underDraw": "Under Draw",
+      "winners": "Winners",
+      "history": "History",
+      "howItWorks": "How It Works"
+    },
+    "language": {
+      "switchTo": "العربية"
+    },
+    "auth": {
+      "signIn": "Sign In",
+      "signUp": "Sign Up",
+      "signOut": "Sign Out"
+    },
+    "userMenu": {
+      "dashboard": "Dashboard",
+      "profile": "Profile",
+      "myTickets": "My Tickets",
+      "transactions": "Transactions"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome {name}, here's an overview of your account",
+    "loading": "Loading...",
+    "emailVerification": {
+      "verified": "Your email verified!",
+      "verifiedDescription": "You now have access to all features",
+      "notVerified": "Verify Your Email",
+      "description": "Please verify your email to access all features",
+      "sendLink": "Send verification link"
+    },
+    "stats": {
+      "totalTickets": "Total Tickets",
+      "activeTickets": "Active Tickets",
+      "winningTickets": "Winning Tickets",
+      "totalSpent": "Total Spent"
+    },
+    "profile": {
+      "title": "Profile Information",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "memberSince": "Member Since",
+      "editProfile": "Edit Profile"
+    },
+    "profile-settings": {
+      "backToProfile": "Back to Profile",
+      "accountSettings": "Account Settings",
+      "security": "Security",
+      "phone": "Phone",
+      "dangerZone": "Danger Zone",
+      "securitySettings": "Security Settings",
+      "password": "Password",
+      "changePassword": "Change your password",
+      "change": "Change",
+      "phoneSettings": "Phone Settings",
+      "phoneNumber": "Phone Number",
+      "noPhoneAdded": "No phone number added",
+      "verified": "Verified",
+      "notVerified": "Not verified",
+      "verify": "Verify",
+      "deleteAccount": "Delete Account",
+      "deleteAccountDescription": "Permanently delete your account. This action cannot be undone.",
+      "delete": "Delete"
+    },
+    "profile-tickets": {
+      "myTickets": "My Tickets",
+      "backToProfile": "Back to Profile",
+      "ticketNumber": "Ticket Number",
+      "competition": "Competition",
+      "purchaseDate": "Purchase Date",
+      "status": "Status",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "won": "Won",
+      "lost": "Lost",
+      "pending": "Pending"
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "browseCompetitions": "Browse Competitions",
+      "myTickets": "My Tickets",
+      "transactions": "Transactions"
+    }
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone Number",
+    "dateOfBirth": "Date of Birth",
+    "nationalId": "National ID",
+    "city": "City",
+    "address": "Address",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "loading": "Loading...",
+    "welcome": "Welcome back!",
+    "createAccount": "Create your account"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "close": "Close"
+  },
+  "cities": {
+    "Amman": "Amman",
+    "Irbid": "Irbid",
+    "Zarqa": "Zarqa",
+    "Aqaba": "Aqaba",
+    "Salt": "Salt",
+    "Madaba": "Madaba",
+    "Karak": "Karak",
+    "Tafilah": "Tafilah",
+    "Mafraq": "Mafraq",
+    "Jerash": "Jerash",
+    "Ajloun": "Ajloun",
+    "Maan": "Maan"
+  },
+  "org": {
+    "login": {
+      "title": "Organization Login",
+      "subtitle": "Sign in to your organization's control panel",
+      "email": "Email Address",
+      "password": "Password",
+      "loginButton": "Sign In",
+      "loggingIn": "Signing in...",
+      "demoAccounts": "Demo Accounts:",
+      "passwordDemo": "Password: password123",
+      "dreamBank": "Dream Bank Jordan",
+      "techCorp": "Advanced Tech Corporation",
+      "manager": "Manager",
+      "admin": "Admin",
+      "supervisor": "Supervisor",
+      "errors": {
+        "invalidCredentials": "Invalid login credentials",
+        "serverError": "Server error",
+        "connectionError": "Connection error to server",
+        "loginFailed": "Login failed",
+        "emailRequired": "Please enter email and password"
+      }
+    },
+    "dashboard": {
+      "loading": "Loading...",
+      "welcome": "Welcome, {name}!",
+      "welcomeMessage": "Welcome to {organization} control panel. From here you can manage competitions and prizes.",
+      "logout": "Sign Out",
+      "role": {
+        "admin": "Admin",
+        "manager": "Manager"
+      },
+      "stats": {
+        "activeCompetitions": "Active Competitions",
+        "ticketsSold": "Tickets Sold",
+        "totalRevenue": "Total Revenue",
+        "participants": "Participants"
+      },
+      "quickActions": {
+        "title": "Quick Actions",
+        "createCompetition": {
+          "title": "Create New Competition",
+          "description": "Add a new competition for your organization"
+        },
+        "viewReports": {
+          "title": "View Reports",
+          "description": "Detailed performance reports"
+        },
+        "organizationSettings": {
+          "title": "Organization Settings",
+          "description": "Update organization data"
+        }
+      },
+      "recentActivity": {
+        "title": "Recent Activity",
+        "competitionCreated": "New competition created",
+        "ticketsSold": "{count} new tickets sold",
+        "timeAgo": {
+          "hours": "{count} hours ago"
+        }
+      }
+    }
+  },
+  "winners": {
+    "title": "Recent Winners",
+    "subtitle": "Real people, real prizes, real dreams fulfilled",
+    "pageTitle": "All Winners - Forsate",
+    "pageDescription": "Meet our verified winners who have achieved their dreams through Forsate chance platform",
+    "statisticsTitle": "Winner Statistics",
+    "totalWinners": "Total Winners",
+    "totalPrizes": "Total Prize Value",
+    "carWinners": "Car Winners",
+    "propertyWinners": "Property Winners",
+    "winnerQuote": "Dreams do come true with Forsate!",
+    "wonTimeAgo": "Won {time}",
+    "viewAllWinners": "View All Winners",
+    "noWinners": "No winners yet. Be the first to win!",
+    "today": "today",
+    "yesterday": "yesterday",
+    "daysAgo": "{days} days ago",
+    "weeksAgo": "{weeks} weeks ago",
+    "monthsAgo": "{months} months ago"
+  },
+  "activity": {
+    "title": "Live Activity",
+    "subtitle": "See what's happening right now on our platform",
+    "recentActivity": "Recent Activity",
+    "live": "LIVE",
+    "justNow": "just now",
+    "minutesAgo": "{minutes}m ago",
+    "hoursAgo": "{hours}h ago",
+    "daysAgo": "{days}d ago",
+    "wonPrize": "won {prize}",
+    "purchasedTickets": "purchased {count} tickets for {opportunity}",
+    "prizeWon": "Prize Won",
+    "currency": "JOD",
+    "noActivity": "No recent activity"
+  },
+
+  "HowItWorks": {
+    "title": "How It Works - Forsate",
+    "description": "Learn how to participate in Jordan's most trusted chance platform. Simple steps to win life-changing prizes.",
+    "hero": {
+      "title": "How It Works",
+      "subtitle": "Simple steps to start your journey towards winning amazing prizes",
+      "cta": "Start Playing Now"
+    },
+    "steps": {
+      "title": "4 Simple Steps to Win",
+      "subtitle": "Getting started is easy and takes just a few minutes",
+      "register": {
+        "title": "Create Account",
+        "description": "Sign up with your email and verify your identity to get started"
+      },
+      "choose": {
+        "title": "Choose Competition",
+        "description": "Browse our active competitions and select your favorite prize"
+      },
+      "purchase": {
+        "title": "Buy Tickets",
+        "description": "Purchase your tickets securely using our trusted payment methods"
+      },
+      "win": {
+        "title": "Win & Claim",
+        "description": "Watch the draw and claim your prize if you're the lucky winner"
+      }
+    },
+    "features": {
+      "title": "Why Choose Forsate?",
+      "subtitle": "We're committed to providing a safe, transparent, and exciting chance experience",
+      "licensed": {
+        "title": "Licensed & Regulated",
+        "description": "Fully licensed by Jordanian authorities and regulated for your protection"
+      },
+      "secure": {
+        "title": "Secure Payments",
+        "description": "Bank-level security with encrypted transactions and trusted payment gateways"
+      },
+      "transparent": {
+        "title": "Transparent Draws",
+        "description": "All draws are conducted live with independent verification and recorded for transparency"
+      },
+      "support": {
+        "title": "24/7 Support",
+        "description": "Our customer support team is available around the clock to help you"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Find answers to common questions about our chance platform",
+      "questions": {
+        "q1": {
+          "question": "How do I know the draws are fair?",
+          "answer": "All our draws are conducted with independent verification. We use certified random number generators and all draws are recorded and audited by third-party organizations."
+        },
+        "q2": {
+          "question": "What payment methods do you accept?",
+          "answer": "We accept all major credit cards, bank transfers, and popular digital payment methods. All transactions are secured with bank-level encryption."
+        },
+        "q3": {
+          "question": "How do I claim my prize if I win?",
+          "answer": "Winners are notified immediately via email and SMS. Prizes can be claimed through our secure platform or at our offices. We provide full support throughout the claiming process."
+        },
+        "q4": {
+          "question": "Is there an age limit to participate?",
+          "answer": "Yes, you must be 18 years or older to participate in our chance competitions. Age verification is required during the registration process."
+        },
+        "q5": {
+          "question": "Can I play from outside Jordan?",
+          "answer": "Currently, our chance platform is only available to residents of Jordan with valid Jordanian identification. This is in compliance with local regulations."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to Start Winning?",
+      "subtitle": "Join thousands of satisfied players and start your journey to winning amazing prizes today",
+      "register": "Create Account",
+      "browse": "Browse Competitions"
+    }
+  }
+}

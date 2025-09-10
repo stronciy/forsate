@@ -1,0 +1,18 @@
+{
+  "title": "إتمام الطلب",
+  "orderSummary": "ملخص الطلب",
+  "quantity": "الكمية:",
+  "total": "المجموع:",
+  "paymentInformation": "معلومات الدفع",
+  "buyerInformation": "معلومات المشتري",
+  "name": "الاسم:",
+  "email": "البريد الإلكتروني:",
+  "phone": "الهاتف:",
+  "paymentMethod": "طريقة الدفع",
+  "developmentMode": "وضع التطوير - شراء مباشر",
+  "developmentModeDescription": "سيتم إنشاء التذاكر مباشرة بدون معالجة دفع",
+  "termsAndConditions": "بالمتابعة، أنت توافق على شروط وأحكام الخدمة وسياسة الخصوصية.",
+  "processing": "جاري المعالجة...",
+  "buyTickets": "شراء التذاكر",
+  "continueShopping": "متابعة التسوق"
+}

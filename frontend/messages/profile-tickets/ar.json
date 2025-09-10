@@ -1,0 +1,23 @@
+{
+  "title": "تذاكري",
+  "backToProfile": "← العودة للملف الشخصي",
+  "all": "الكل",
+  "active": "نشط",
+  "completed": "مكتمل",
+  "won": "فائز",
+  "lost": "لم يفز",
+  "pending": "في الانتظار",
+  "noTicketsFound": "لا توجد تذاكر",
+  "noParticipation": "لم تشارك في أي فرص بعد",
+  "browseOpportunities": "تصفح الفرص",
+  "organization": "المنظمة: ",
+  "ticketNumber": "رقم التذكرة",
+  "prizeValue": "قيمة الجائزة",
+  "ticketPrice": "سعر التذكرة",
+  "drawDate": "تاريخ السحب",
+  "purchaseDate": "تاريخ الشراء",
+  "viewDetails": "عرض التفاصيل",
+  "won": "فائز",
+  "lost": "خاسر",
+  "pending": "في الانتظار"
+}
